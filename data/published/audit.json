@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:18:26.627Z",
+  "generatedAt": "2026-11-29T15:20:40.646Z",
   "passed": true,
   "summary": {
     "signalCount": 97,
@@ -9,7 +9,7 @@
     "distinctSources": 10,
     "distinctThemes": 8,
     "distinctFunctions": 6,
-    "distinctIndustries": 7
+    "distinctIndustries": 6
   },
   "distributions": {
     "signalSources": [
@@ -79,11 +79,11 @@
     "signalFunctions": [
       {
         "name": "strategy",
-        "count": 41
+        "count": 39
       },
       {
         "name": "engineering",
-        "count": 25
+        "count": 27
       },
       {
         "name": "operations",
@@ -105,26 +105,22 @@
     "signalIndustries": [
       {
         "name": "Enterprise",
-        "count": 28
+        "count": 30
       },
       {
         "name": "Research",
-        "count": 27
+        "count": 26
       },
       {
         "name": "Software",
-        "count": 22
+        "count": 24
       },
       {
         "name": "Support",
-        "count": 15
+        "count": 14
       },
       {
         "name": "Manufacturing",
-        "count": 2
-      },
-      {
-        "name": "Consulting",
         "count": 2
       },
       {
@@ -139,7 +135,7 @@
       },
       {
         "name": "Open-Source Stack",
-        "count": 18
+        "count": 20
       },
       {
         "name": "Model Platforms",
@@ -147,7 +143,7 @@
       },
       {
         "name": "Customer Operations",
-        "count": 8
+        "count": 7
       },
       {
         "name": "Workflow Orchestration",
@@ -155,7 +151,7 @@
       },
       {
         "name": "Executive Intelligence",
-        "count": 6
+        "count": 5
       },
       {
         "name": "Multimodal Operations",
@@ -169,23 +165,19 @@
     "useCaseIndustries": [
       {
         "name": "Enterprise",
-        "count": 6
+        "count": 7
       },
       {
         "name": "Software",
-        "count": 5
+        "count": 4
+      },
+      {
+        "name": "SaaS",
+        "count": 3
       },
       {
         "name": "Research",
         "count": 3
-      },
-      {
-        "name": "SaaS",
-        "count": 2
-      },
-      {
-        "name": "Support",
-        "count": 1
       },
       {
         "name": "Manufacturing",
@@ -227,11 +219,7 @@
       },
       {
         "name": "risk",
-        "count": 4
-      },
-      {
-        "name": "product",
-        "count": 3
+        "count": 5
       },
       {
         "name": "customer_experience",
@@ -240,20 +228,24 @@
       {
         "name": "engineering",
         "count": 2
+      },
+      {
+        "name": "product",
+        "count": 2
       }
     ],
     "predictionImpactAreas": [
-      {
-        "name": "operations",
-        "count": 5
-      },
       {
         "name": "strategy",
         "count": 5
       },
       {
+        "name": "operations",
+        "count": 4
+      },
+      {
         "name": "engineering",
-        "count": 2
+        "count": 3
       },
       {
         "name": "customer_experience",
