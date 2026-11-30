@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T15:20:40.646Z",
+  "generatedAt": "2026-11-30T18:50:27.918Z",
   "passed": true,
   "summary": {
-    "signalCount": 97,
+    "signalCount": 93,
     "useCaseCount": 24,
     "predictionCount": 15,
     "reportCount": 4,
     "distinctSources": 10,
-    "distinctThemes": 8,
+    "distinctThemes": 9,
     "distinctFunctions": 6,
-    "distinctIndustries": 6
+    "distinctIndustries": 9
   },
   "distributions": {
     "signalSources": [
@@ -23,14 +23,14 @@
       },
       {
         "name": "YouTube/Bilibili",
-        "count": 16
-      },
-      {
-        "name": "arXiv AI Research",
-        "count": 6
+        "count": 12
       },
       {
         "name": "OpenAI",
+        "count": 6
+      },
+      {
+        "name": "arXiv AI Research",
         "count": 6
       },
       {
@@ -57,19 +57,19 @@
     "signalTypes": [
       {
         "name": "news",
-        "count": 31
+        "count": 32
       },
       {
         "name": "release",
         "count": 28
       },
       {
-        "name": "use_case_signal",
-        "count": 20
-      },
-      {
         "name": "market_signal",
         "count": 16
+      },
+      {
+        "name": "use_case_signal",
+        "count": 15
       },
       {
         "name": "tool_update",
@@ -79,7 +79,7 @@
     "signalFunctions": [
       {
         "name": "strategy",
-        "count": 39
+        "count": 35
       },
       {
         "name": "engineering",
@@ -87,55 +87,67 @@
       },
       {
         "name": "operations",
-        "count": 13
+        "count": 11
       },
       {
         "name": "product",
-        "count": 10
+        "count": 8
       },
       {
         "name": "risk",
-        "count": 4
+        "count": 6
       },
       {
         "name": "customer_experience",
-        "count": 4
+        "count": 6
       }
     ],
     "signalIndustries": [
-      {
-        "name": "Enterprise",
-        "count": 30
-      },
       {
         "name": "Research",
         "count": 26
       },
       {
+        "name": "Enterprise",
+        "count": 25
+      },
+      {
         "name": "Software",
-        "count": 24
+        "count": 22
       },
       {
         "name": "Support",
-        "count": 14
-      },
-      {
-        "name": "Manufacturing",
-        "count": 2
+        "count": 15
       },
       {
         "name": "Healthcare",
+        "count": 1
+      },
+      {
+        "name": "Consulting",
+        "count": 1
+      },
+      {
+        "name": "Education",
+        "count": 1
+      },
+      {
+        "name": "Financial Services",
+        "count": 1
+      },
+      {
+        "name": "Manufacturing",
         "count": 1
       }
     ],
     "signalThemes": [
       {
         "name": "Frontier Research",
-        "count": 38
+        "count": 39
       },
       {
         "name": "Open-Source Stack",
-        "count": 20
+        "count": 18
       },
       {
         "name": "Model Platforms",
@@ -147,44 +159,48 @@
       },
       {
         "name": "Workflow Orchestration",
-        "count": 7
+        "count": 6
       },
       {
         "name": "Executive Intelligence",
-        "count": 5
-      },
-      {
-        "name": "Multimodal Operations",
-        "count": 2
+        "count": 3
       },
       {
         "name": "Knowledge Systems",
+        "count": 1
+      },
+      {
+        "name": "Document Intelligence",
+        "count": 1
+      },
+      {
+        "name": "Multimodal Operations",
         "count": 1
       }
     ],
     "useCaseIndustries": [
       {
         "name": "Enterprise",
-        "count": 7
+        "count": 6
       },
       {
         "name": "Software",
-        "count": 4
-      },
-      {
-        "name": "SaaS",
-        "count": 3
+        "count": 5
       },
       {
         "name": "Research",
         "count": 3
       },
       {
-        "name": "Manufacturing",
-        "count": 1
+        "name": "SaaS",
+        "count": 2
       },
       {
         "name": "Consulting",
+        "count": 2
+      },
+      {
+        "name": "Support",
         "count": 1
       },
       {
@@ -211,7 +227,7 @@
     "useCaseFunctions": [
       {
         "name": "operations",
-        "count": 7
+        "count": 6
       },
       {
         "name": "strategy",
@@ -219,18 +235,18 @@
       },
       {
         "name": "risk",
-        "count": 5
+        "count": 4
       },
       {
         "name": "customer_experience",
-        "count": 2
-      },
-      {
-        "name": "engineering",
-        "count": 2
+        "count": 3
       },
       {
         "name": "product",
+        "count": 3
+      },
+      {
+        "name": "engineering",
         "count": 2
       }
     ],
