@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-02T01:49:20.263Z",
-  "passed": false,
+  "generatedAt": "2026-12-03T06:44:47.723Z",
+  "passed": true,
   "summary": {
-    "signalCount": 75,
+    "signalCount": 97,
     "useCaseCount": 24,
     "predictionCount": 15,
     "reportCount": 4,
-    "distinctSources": 8,
-    "distinctThemes": 9,
+    "distinctSources": 10,
+    "distinctThemes": 8,
     "distinctFunctions": 6,
-    "distinctIndustries": 5
+    "distinctIndustries": 6
   },
   "distributions": {
     "signalSources": [
@@ -22,15 +22,23 @@
         "count": 16
       },
       {
+        "name": "YouTube/Bilibili",
+        "count": 16
+      },
+      {
+        "name": "arXiv AI Research",
+        "count": 6
+      },
+      {
+        "name": "Google AI",
+        "count": 6
+      },
+      {
         "name": "OpenAI",
         "count": 6
       },
       {
         "name": "Hugging Face",
-        "count": 6
-      },
-      {
-        "name": "Google AI",
         "count": 6
       },
       {
@@ -53,7 +61,11 @@
       },
       {
         "name": "news",
-        "count": 26
+        "count": 28
+      },
+      {
+        "name": "use_case_signal",
+        "count": 22
       },
       {
         "name": "market_signal",
@@ -62,68 +74,68 @@
       {
         "name": "tool_update",
         "count": 3
-      },
-      {
-        "name": "use_case_signal",
-        "count": 2
       }
     ],
     "signalFunctions": [
       {
-        "name": "engineering",
-        "count": 29
-      },
-      {
         "name": "strategy",
-        "count": 26
+        "count": 41
       },
       {
-        "name": "product",
-        "count": 8
-      },
-      {
-        "name": "risk",
-        "count": 4
-      },
-      {
-        "name": "customer_experience",
-        "count": 4
+        "name": "engineering",
+        "count": 31
       },
       {
         "name": "operations",
-        "count": 4
+        "count": 10
+      },
+      {
+        "name": "product",
+        "count": 7
+      },
+      {
+        "name": "customer_experience",
+        "count": 5
+      },
+      {
+        "name": "risk",
+        "count": 3
       }
     ],
     "signalIndustries": [
       {
         "name": "Software",
-        "count": 26
+        "count": 29
       },
       {
         "name": "Enterprise",
-        "count": 22
+        "count": 27
       },
       {
         "name": "Research",
-        "count": 14
+        "count": 25
       },
       {
         "name": "Support",
-        "count": 12
+        "count": 14
       },
       {
-        "name": "Financial Services",
+        "name": "Education",
+        "count": 1
+      },
+      {
+        "name": "Consulting",
         "count": 1
       }
     ],
     "signalThemes": [
       {
         "name": "Frontier Research",
-        "count": 24
+        "count": 39
       },
       {
         "name": "Model Platforms",
-        "count": 21
+        "count": 20
       },
       {
         "name": "Open-Source Stack",
@@ -131,26 +143,22 @@
       },
       {
         "name": "Customer Operations",
-        "count": 5
-      },
-      {
-        "name": "Executive Intelligence",
-        "count": 3
+        "count": 7
       },
       {
         "name": "Workflow Orchestration",
-        "count": 2
+        "count": 6
+      },
+      {
+        "name": "Executive Intelligence",
+        "count": 6
       },
       {
         "name": "Knowledge Systems",
         "count": 1
       },
       {
-        "name": "Governance and Controls",
-        "count": 1
-      },
-      {
-        "name": "Document Intelligence",
+        "name": "Multimodal Operations",
         "count": 1
       }
     ],
@@ -198,16 +206,16 @@
     ],
     "useCaseFunctions": [
       {
-        "name": "strategy",
+        "name": "operations",
         "count": 6
       },
       {
-        "name": "operations",
+        "name": "strategy",
         "count": 5
       },
       {
         "name": "risk",
-        "count": 5
+        "count": 4
       },
       {
         "name": "engineering",
@@ -215,7 +223,7 @@
       },
       {
         "name": "customer_experience",
-        "count": 2
+        "count": 3
       },
       {
         "name": "product",
@@ -245,8 +253,5 @@
       }
     ]
   },
-  "warnings": [
-    "Source concentration is high: GitHub Releases accounts for 37% of published items.",
-    "Industry coverage is narrow: only 5 primary industries appear in the published signal set."
-  ]
+  "warnings": []
 }
