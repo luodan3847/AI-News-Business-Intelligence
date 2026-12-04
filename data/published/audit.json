@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T06:44:47.723Z",
+  "generatedAt": "2026-12-04T14:34:40.877Z",
   "passed": true,
   "summary": {
-    "signalCount": 97,
+    "signalCount": 89,
     "useCaseCount": 24,
     "predictionCount": 15,
     "reportCount": 4,
@@ -23,7 +23,7 @@
       },
       {
         "name": "YouTube/Bilibili",
-        "count": 16
+        "count": 8
       },
       {
         "name": "arXiv AI Research",
@@ -56,20 +56,20 @@
     ],
     "signalTypes": [
       {
+        "name": "news",
+        "count": 29
+      },
+      {
         "name": "release",
         "count": 28
       },
       {
-        "name": "news",
-        "count": 28
+        "name": "market_signal",
+        "count": 16
       },
       {
         "name": "use_case_signal",
-        "count": 22
-      },
-      {
-        "name": "market_signal",
-        "count": 16
+        "count": 13
       },
       {
         "name": "tool_update",
@@ -79,22 +79,22 @@
     "signalFunctions": [
       {
         "name": "strategy",
-        "count": 41
+        "count": 35
       },
       {
         "name": "engineering",
-        "count": 31
+        "count": 30
       },
       {
         "name": "operations",
         "count": 10
       },
       {
-        "name": "product",
-        "count": 7
+        "name": "customer_experience",
+        "count": 6
       },
       {
-        "name": "customer_experience",
+        "name": "product",
         "count": 5
       },
       {
@@ -105,22 +105,22 @@
     "signalIndustries": [
       {
         "name": "Software",
-        "count": 29
-      },
-      {
-        "name": "Enterprise",
-        "count": 27
-      },
-      {
-        "name": "Research",
         "count": 25
       },
       {
-        "name": "Support",
-        "count": 14
+        "name": "Enterprise",
+        "count": 25
       },
       {
-        "name": "Education",
+        "name": "Research",
+        "count": 24
+      },
+      {
+        "name": "Support",
+        "count": 13
+      },
+      {
+        "name": "Legal",
         "count": 1
       },
       {
@@ -131,35 +131,35 @@
     "signalThemes": [
       {
         "name": "Frontier Research",
-        "count": 39
+        "count": 35
       },
       {
         "name": "Model Platforms",
-        "count": 20
+        "count": 21
       },
       {
         "name": "Open-Source Stack",
-        "count": 17
+        "count": 15
       },
       {
         "name": "Customer Operations",
-        "count": 7
-      },
-      {
-        "name": "Workflow Orchestration",
-        "count": 6
+        "count": 8
       },
       {
         "name": "Executive Intelligence",
-        "count": 6
+        "count": 4
       },
       {
-        "name": "Knowledge Systems",
-        "count": 1
+        "name": "Workflow Orchestration",
+        "count": 2
       },
       {
         "name": "Multimodal Operations",
-        "count": 1
+        "count": 2
+      },
+      {
+        "name": "Governance and Controls",
+        "count": 2
       }
     ],
     "useCaseIndustries": [
@@ -172,11 +172,11 @@
         "count": 6
       },
       {
-        "name": "Research",
-        "count": 3
+        "name": "SaaS",
+        "count": 2
       },
       {
-        "name": "SaaS",
+        "name": "Research",
         "count": 2
       },
       {
@@ -185,6 +185,10 @@
       },
       {
         "name": "Media",
+        "count": 1
+      },
+      {
+        "name": "Support",
         "count": 1
       },
       {
@@ -207,44 +211,44 @@
     "useCaseFunctions": [
       {
         "name": "operations",
-        "count": 6
+        "count": 7
       },
       {
         "name": "strategy",
         "count": 5
-      },
-      {
-        "name": "risk",
-        "count": 4
-      },
-      {
-        "name": "engineering",
-        "count": 4
       },
       {
         "name": "customer_experience",
         "count": 3
       },
       {
+        "name": "risk",
+        "count": 3
+      },
+      {
+        "name": "engineering",
+        "count": 3
+      },
+      {
         "name": "product",
-        "count": 2
+        "count": 3
       }
     ],
     "predictionImpactAreas": [
-      {
-        "name": "strategy",
-        "count": 5
-      },
       {
         "name": "operations",
         "count": 5
       },
       {
-        "name": "customer_experience",
-        "count": 2
+        "name": "strategy",
+        "count": 5
       },
       {
         "name": "engineering",
+        "count": 2
+      },
+      {
+        "name": "customer_experience",
         "count": 2
       },
       {
