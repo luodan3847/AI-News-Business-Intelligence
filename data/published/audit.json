@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T15:25:59.676Z",
+  "generatedAt": "2026-12-06T15:27:38.004Z",
   "passed": true,
   "summary": {
-    "signalCount": 81,
+    "signalCount": 97,
     "useCaseCount": 24,
     "predictionCount": 15,
     "reportCount": 4,
-    "distinctSources": 9,
+    "distinctSources": 10,
     "distinctThemes": 8,
     "distinctFunctions": 6,
     "distinctIndustries": 6
@@ -19,6 +19,10 @@
       },
       {
         "name": "Hacker News",
+        "count": 16
+      },
+      {
+        "name": "YouTube/Bilibili",
         "count": 16
       },
       {
@@ -52,20 +56,20 @@
     ],
     "signalTypes": [
       {
-        "name": "news",
-        "count": 30
+        "name": "release",
+        "count": 29
       },
       {
-        "name": "release",
+        "name": "news",
         "count": 28
+      },
+      {
+        "name": "use_case_signal",
+        "count": 21
       },
       {
         "name": "market_signal",
         "count": 16
-      },
-      {
-        "name": "use_case_signal",
-        "count": 4
       },
       {
         "name": "tool_update",
@@ -75,23 +79,23 @@
     "signalFunctions": [
       {
         "name": "strategy",
-        "count": 29
+        "count": 37
       },
       {
         "name": "engineering",
-        "count": 28
+        "count": 30
       },
       {
         "name": "operations",
-        "count": 9
+        "count": 13
       },
       {
         "name": "product",
-        "count": 6
+        "count": 7
       },
       {
         "name": "customer_experience",
-        "count": 6
+        "count": 7
       },
       {
         "name": "risk",
@@ -101,53 +105,53 @@
     "signalIndustries": [
       {
         "name": "Enterprise",
-        "count": 26
+        "count": 31
       },
       {
         "name": "Software",
-        "count": 22
+        "count": 25
       },
       {
         "name": "Research",
-        "count": 17
+        "count": 22
       },
       {
         "name": "Support",
-        "count": 14
-      },
-      {
-        "name": "Legal",
-        "count": 1
+        "count": 15
       },
       {
         "name": "Consulting",
+        "count": 3
+      },
+      {
+        "name": "Legal",
         "count": 1
       }
     ],
     "signalThemes": [
       {
         "name": "Frontier Research",
-        "count": 28
+        "count": 36
       },
       {
         "name": "Model Platforms",
-        "count": 21
+        "count": 20
       },
       {
         "name": "Open-Source Stack",
-        "count": 14
+        "count": 17
       },
       {
         "name": "Customer Operations",
-        "count": 8
+        "count": 9
       },
       {
         "name": "Executive Intelligence",
-        "count": 4
+        "count": 6
       },
       {
         "name": "Workflow Orchestration",
-        "count": 2
+        "count": 5
       },
       {
         "name": "Multimodal Operations",
@@ -165,7 +169,7 @@
       },
       {
         "name": "Software",
-        "count": 6
+        "count": 5
       },
       {
         "name": "SaaS",
@@ -173,6 +177,10 @@
       },
       {
         "name": "Legal",
+        "count": 2
+      },
+      {
+        "name": "Support",
         "count": 2
       },
       {
@@ -185,10 +193,6 @@
       },
       {
         "name": "Media",
-        "count": 1
-      },
-      {
-        "name": "Support",
         "count": 1
       },
       {
@@ -214,12 +218,12 @@
         "count": 5
       },
       {
-        "name": "engineering",
+        "name": "customer_experience",
         "count": 4
       },
       {
-        "name": "customer_experience",
-        "count": 3
+        "name": "engineering",
+        "count": 4
       },
       {
         "name": "risk",
@@ -227,7 +231,7 @@
       },
       {
         "name": "product",
-        "count": 3
+        "count": 2
       }
     ],
     "predictionImpactAreas": [
