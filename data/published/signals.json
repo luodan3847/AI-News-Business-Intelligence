@@ -1,7 +1,7 @@
 [
   {
     "id": "a1a94eeeab22",
-    "rawIngestionId": "c0f4252e-f591-478d-9ead-dee5405ef0f9",
+    "rawIngestionId": "8185903a-029c-48eb-9f24-f5f6d3f52b3f",
     "signalType": "release",
     "title": "huggingface/transformers v5.26.0 released",
     "summary": "## New Model additions ### Qwen4 <img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" /> Qwen4 is a model that combines Gated DeltaNet and Qwen This matters most for product.",
@@ -38,7 +38,7 @@
   },
   {
     "id": "8b8028708f7c",
-    "rawIngestionId": "7aaab91f-a999-47a5-b269-f70954ce6b18",
+    "rawIngestionId": "1029ca20-5609-4eb5-82e6-9e8c680861a9",
     "signalType": "release",
     "title": "anthropics/claude-code v2.1.345 released",
     "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to select text in fullscreen mode without dragg This matters most for operations.",
@@ -77,7 +77,7 @@
   },
   {
     "id": "0611a62322f1",
-    "rawIngestionId": "61f065e0-dc1f-4615-a357-9bf89521f92c",
+    "rawIngestionId": "c1cee040-4172-4abc-af13-f65524d8cf7b",
     "signalType": "release",
     "title": "anthropics/claude-code v2.1.340 released",
     "summary": "## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Ant This matters most for risk.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "07a756374890",
-    "rawIngestionId": "f6a4a64a-0c2f-4f80-b523-f4d8fd8be596",
+    "rawIngestionId": "f83a119b-1157-45c0-aedd-1bc9c6a7b45d",
     "signalType": "release",
     "title": "anthropics/claude-code v2.1.346 released",
     "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to `claude plugin uninstall` and `/plugin` whe This matters most for engineering.",
@@ -151,7 +151,7 @@
   },
   {
     "id": "48ef1016eefa",
-    "rawIngestionId": "0ba4038e-b296-4876-b2d5-07c4e5118cbf",
+    "rawIngestionId": "4bac1c4a-0565-478b-b583-ed3d64356934",
     "signalType": "release",
     "title": "anthropics/claude-code v2.1.341 released",
     "summary": "## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions starting in auto mode when `\"defaultMode\": \"d This matters most for risk.",
@@ -188,7 +188,7 @@
   },
   {
     "id": "1d37ad4c6083",
-    "rawIngestionId": "36e2d72b-7d9c-4898-8621-69fde13abf4d",
+    "rawIngestionId": "81984b78-c44f-4da6-b773-0d293b27965b",
     "signalType": "release",
     "title": "ollama/ollama v0.40.20 released",
     "summary": "## Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ```sh ollama run medgemma2 ``` ## Molmo 3 Molmo 3 is Ai2's open vision-language model family, availabl This matters most for operations.",
@@ -222,41 +222,8 @@
     "status": "approved"
   },
   {
-    "id": "c1b1454d6c05",
-    "rawIngestionId": "00553b96-e57a-41ec-8634-8f508ba197b6",
-    "signalType": "release",
-    "title": "openai/openai-python v3.64.0 released",
-    "summary": "## [3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05) ### ⚠ BREAKING CHANGES * **api:** Type checkers can flag direct `provider.region` access even for bucket-only callers. At runtim This matters most for product.",
-    "sourceName": "GitHub Releases",
-    "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
-    "publishedAt": "2026-12-05T02:59:33Z",
-    "vendors": [
-      "OpenAI",
-      "GitHub"
-    ],
-    "technologies": [
-      "OpenAI",
-      "RAG",
-      "agents"
-    ],
-    "industries": [
-      "Support",
-      "Software"
-    ],
-    "functions": [
-      "product",
-      "customer_experience"
-    ],
-    "impactScore": 79,
-    "noveltyScore": 68,
-    "confidenceScore": 86,
-    "businessImpact": "This signal matters because it changes how teams in product can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where product outcomes can be measured week to week.",
-    "status": "approved"
-  },
-  {
     "id": "fd9800aa5346",
-    "rawIngestionId": "fe6127c1-e0c2-4ff3-aa3f-e6875469bc09",
+    "rawIngestionId": "874e643f-4e72-4812-bae4-50af6bea89c6",
     "signalType": "release",
     "title": "microsoft/autogen python-v0.7.4 released",
     "summary": "## What's Changed * Update docs for 0.7.3 by @ekzhu in https://github.com/microsoft/autogen/pull/6948 * Update readme with agent-as-tool by @ekzhu in https://github.com/microsoft/autogen/pull/6949 * Fix Redis Deserializa This matters most for customer experience.",
@@ -284,7 +251,7 @@
   },
   {
     "id": "c7fff353b323",
-    "rawIngestionId": "709482db-1492-4b59-b155-57da359785b0",
+    "rawIngestionId": "90538da2-ceb2-4cc4-a3f0-2d9bdec03ab3",
     "signalType": "release",
     "title": "microsoft/autogen python-v0.7.3 released",
     "summary": "## What's Changed * Update website for 0.7.2 by @ekzhu in https://github.com/microsoft/autogen/pull/6902 * Typo in docs for 'NoOpTracerProvider' by @nicsuzor in https://github.com/microsoft/autogen/pull/6915 * Fix MCP ex This matters most for customer experience.",
@@ -316,7 +283,7 @@
   },
   {
     "id": "efcd59369cc3",
-    "rawIngestionId": "abb674ab-5b05-4a4f-9e38-0a7529da4fbb",
+    "rawIngestionId": "8fdc4cf3-5bd5-440f-ae9f-3673b099d7d2",
     "signalType": "news",
     "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
     "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. C This matters most for strategy.",
@@ -348,7 +315,7 @@
   },
   {
     "id": "fc668e910dbc",
-    "rawIngestionId": "731b8922-9c4b-42c4-88e8-81749417a411",
+    "rawIngestionId": "a8202861-1991-4dd9-9c2d-5482cdff2ec4",
     "signalType": "news",
     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
     "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited s This matters most for strategy.",
@@ -375,8 +342,39 @@
     "status": "approved"
   },
   {
+    "id": "a0d8d7f40b1c",
+    "rawIngestionId": "f075b9ff-fcdf-432c-818f-f9230ab90528",
+    "signalType": "release",
+    "title": "openai/openai-python v3.68.0 released",
+    "summary": "## [3.68.0](https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0) (2026-12-12) ### Features * **api:** support agent session expiration ([#4401](https://github.com/openai/openai-python/issues/4401)) ([2be378 This matters most for product.",
+    "sourceName": "GitHub Releases",
+    "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+    "publishedAt": "2026-12-12T04:27:21Z",
+    "vendors": [
+      "OpenAI",
+      "GitHub"
+    ],
+    "technologies": [
+      "OpenAI"
+    ],
+    "industries": [
+      "Support",
+      "Software"
+    ],
+    "functions": [
+      "product",
+      "customer_experience"
+    ],
+    "impactScore": 79,
+    "noveltyScore": 60,
+    "confidenceScore": 86,
+    "businessImpact": "This signal matters because it changes how teams in product can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where product outcomes can be measured week to week.",
+    "status": "approved"
+  },
+  {
     "id": "54fa9eff005c",
-    "rawIngestionId": "fce0bd54-a224-4dc4-91b1-a44f3ef75087",
+    "rawIngestionId": "b9c3c99f-81e8-453c-9e8c-ff9db6c304e2",
     "signalType": "release",
     "title": "openai/openai-python v3.66.0 released",
     "summary": "## [3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07) ### Features * **api:** add moderation options to image edits ([#4380](https://github.com/openai/openai-python/issues/4380)) ([2 This matters most for engineering.",
@@ -410,7 +408,7 @@
   },
   {
     "id": "0da7a8b49e6d",
-    "rawIngestionId": "bb256f62-33c3-48f5-ba94-60a44e0f78bb",
+    "rawIngestionId": "f183a096-1942-4cd0-9736-688f6adf039b",
     "signalType": "release",
     "title": "microsoft/autogen python-v0.7.2 released",
     "summary": "## What's Changed * Update website 0.7.1 by @ekzhu in https://github.com/microsoft/autogen/pull/6869 * Update OpenAIAssistantAgent doc by @ekzhu in https://github.com/microsoft/autogen/pull/6870 * Update 0.7.1 website re This matters most for engineering.",
@@ -445,13 +443,13 @@
   },
   {
     "id": "b0567129d268",
-    "rawIngestionId": "7da5d666-71f1-4346-afc1-45a24e7ad1d7",
+    "rawIngestionId": "58bdac73-ba03-4901-a711-fcb6c6713e3e",
     "signalType": "release",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
     "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while t This matters most for customer experience.",
     "sourceName": "Anthropic",
     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "publishedAt": "2026-12-11T23:06:26.262Z",
+    "publishedAt": "2026-12-12T21:52:49.149Z",
     "vendors": [
       "Anthropic",
       "OpenAI"
@@ -475,7 +473,7 @@
   },
   {
     "id": "253d8f62e637",
-    "rawIngestionId": "48feb14f-b6c2-4f1d-8f7b-4a9f885c44c6",
+    "rawIngestionId": "77b793ee-2e4e-4111-833a-b4aeb10da09c",
     "signalType": "market_signal",
     "title": "Show HN: AgentState – Lightweight state manager for multi-agent AI workflows",
     "summary": "AgentState to solve a problem I kept running into: managing state for multi-agent AI systems is surprisingly hard. When you have multiple AI agents that need to coordinate, persist their state, and query each other&#x27; This matters most for product.",
@@ -504,7 +502,7 @@
   },
   {
     "id": "b4144e987367",
-    "rawIngestionId": "832c7419-1b5c-486d-a4b4-8c292b08fea6",
+    "rawIngestionId": "ab3755fc-0403-4dfd-8d89-b08b4cac4fbf",
     "signalType": "market_signal",
     "title": "Ask HN: How are you orchestrating multi-agent AI workflows in production?",
     "summary": "I&#x27;ve been building AI agent pipelines for the past year and curious how others handle it. Specifically:<p>- Do you use a framework (LangChain, CrewAI) or roll your own - How do you handle agent-to-agent data passing This matters most for product.",
@@ -534,13 +532,13 @@
   },
   {
     "id": "617c2fb24f2f",
-    "rawIngestionId": "f83af78a-e005-4e9f-954b-b32aa2d09495",
+    "rawIngestionId": "f566cc0e-5539-4cf9-8388-fbe0920489b2",
     "signalType": "use_case_signal",
     "title": "The Enterprise AI Harness for the Agentic Enterprise | Dreamforce 2026",
     "summary": "The Enterprise AI Harness for the Agentic Enterprise | Dreamforce 2026 This matters most for Enterprise.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=ACXnBZpwH0k",
-    "publishedAt": "2026-12-11T23:06:28.771Z",
+    "publishedAt": "2026-12-12T21:52:51.657Z",
     "vendors": [],
     "technologies": [],
     "industries": [
@@ -556,7 +554,7 @@
   },
   {
     "id": "640259d343a4",
-    "rawIngestionId": "a37e98b4-44de-42ef-8aaa-7a1c682c13e3",
+    "rawIngestionId": "7ea06c6d-1677-4469-b65d-06f59a26051f",
     "signalType": "tool_update",
     "title": "Agentic Video Motion Editing with Point Tracks",
     "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while ke This matters most for engineering.",
@@ -582,7 +580,7 @@
   },
   {
     "id": "549656e6828b",
-    "rawIngestionId": "df7117d5-d094-4496-a9fc-cba80f0f9ed9",
+    "rawIngestionId": "807106cc-c344-40d5-98da-9f2a6b8c5b4c",
     "signalType": "release",
     "title": "ollama/ollama v0.40.22 released",
     "summary": "## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarte This matters most for engineering.",
@@ -616,7 +614,7 @@
   },
   {
     "id": "14648036f6dc",
-    "rawIngestionId": "5fee39eb-b3de-4fb2-8d1e-a421879d253f",
+    "rawIngestionId": "39070a67-5039-4b8c-9e3f-b56874a20869",
     "signalType": "news",
     "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
     "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, This matters most for engineering.",
@@ -644,7 +642,7 @@
   },
   {
     "id": "6f6b30ebfd3d",
-    "rawIngestionId": "107a62f7-56cf-44fe-a605-7da6845130f6",
+    "rawIngestionId": "5bafc8de-9bed-425b-b774-3aeac435b7d4",
     "signalType": "release",
     "title": "huggingface/transformers v5.27.0 released",
     "summary": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 <img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4002be53-6291-49cf-b76a-702ee4769ee4\" /> Cohere ASR v2 is a Conformer This matters most for product.",
@@ -675,35 +673,8 @@
     "status": "approved"
   },
   {
-    "id": "75a3e1eecc19",
-    "rawIngestionId": "d2773869-40fa-4979-a547-c9150ea34730",
-    "signalType": "release",
-    "title": "langchain-ai/langchain langchain==1.5.3 released",
-    "summary": "Changes since langchain==1.5.2 release(langchain): 1.5.3 (#42354) chore(langchain): allow `langgraph` 1.3 (#42353) feat(core): raise `IncompleteStreamError` when a stream ends without a finish signal (#42321) feat(langch This matters most for business operations.",
-    "sourceName": "GitHub Releases",
-    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
-    "publishedAt": "2026-12-09T02:15:57Z",
-    "vendors": [
-      "Anthropic",
-      "OpenAI"
-    ],
-    "technologies": [
-      "Claude",
-      "OpenAI",
-      "MCP"
-    ],
-    "industries": [],
-    "functions": [],
-    "impactScore": 71,
-    "noveltyScore": 68,
-    "confidenceScore": 86,
-    "businessImpact": "This signal matters because it changes how teams in business operations can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where business operations outcomes can be measured week to week.",
-    "status": "approved"
-  },
-  {
     "id": "7851ebfb49b3",
-    "rawIngestionId": "551dcdea-366e-42a6-9160-4ceeccff5d67",
+    "rawIngestionId": "8da102e6-0471-4d92-804c-9881f83d616b",
     "signalType": "release",
     "title": "microsoft/autogen python-v0.7.5 released",
     "summary": "## What's Changed * Fix docs dotnet core typo by @lach-g in https://github.com/microsoft/autogen/pull/6950 * Fix loading streaming Bedrock response with tool usage with empty argument by @pawel-dabro in https://github.co This matters most for engineering.",
@@ -741,7 +712,7 @@
   },
   {
     "id": "ee1eb1251307",
-    "rawIngestionId": "e6c353df-af2b-4da4-9e72-8fbd46e0ee52",
+    "rawIngestionId": "7c2935c6-db59-48fe-908d-784602c1f5e0",
     "signalType": "release",
     "title": "ollama/ollama v0.40.21 released",
     "summary": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. <img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" /> ## What's Changed * buil This matters most for Software.",
@@ -767,7 +738,7 @@
   },
   {
     "id": "5ea9e117e327",
-    "rawIngestionId": "6b24fa66-1643-41ae-85c4-f12de92aa851",
+    "rawIngestionId": "7b623dd5-6314-4b70-a1c3-68b799bdca1d",
     "signalType": "news",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\">Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes A This matters most for engineering.",
@@ -797,13 +768,13 @@
   },
   {
     "id": "23976973b79e",
-    "rawIngestionId": "fab99417-7cd3-4cd3-8dd9-f6c16670de98",
+    "rawIngestionId": "3e0deb63-8003-4788-b3ba-f5c12ff4a149",
     "signalType": "news",
     "title": "SIMAAn agent that plays, reasons, and learns with you",
     "summary": "SIMAAn agent that plays, reasons, and learns with you from Google DeepMind This matters most for business operations.",
     "sourceName": "Google DeepMind",
     "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/",
-    "publishedAt": "2026-12-11T23:06:26.504Z",
+    "publishedAt": "2026-12-12T21:52:49.253Z",
     "vendors": [
       "Google",
       "Google DeepMind",
@@ -821,7 +792,7 @@
   },
   {
     "id": "09328c1c5527",
-    "rawIngestionId": "51993a5b-16c1-4a44-94aa-b03513ee58ca",
+    "rawIngestionId": "0dc4ab45-6f84-41bd-9e66-34f719e6f905",
     "signalType": "release",
     "title": "huggingface/transformers v5.25.1 released",
     "summary": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo  This matters most for risk.",
@@ -849,7 +820,7 @@
   },
   {
     "id": "147a199b508f",
-    "rawIngestionId": "e0513cd5-88ac-4332-80e2-cb8b9c58e0bc",
+    "rawIngestionId": "36c8d7c2-787d-4f92-8261-fdd9de9dd88d",
     "signalType": "news",
     "title": "We’re co-designing an AI research assistant for policymakers.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\">Google is co-designing Policy Compass, an AI assistant to help policymakers test dra This matters most for risk.",
@@ -877,7 +848,7 @@
   },
   {
     "id": "accfbdf3979a",
-    "rawIngestionId": "a0ed4646-3f8c-45b7-af80-4924113e5a34",
+    "rawIngestionId": "685053b0-d2b7-462b-b7bd-5704b32c96d1",
     "signalType": "release",
     "title": "openai/openai-python v3.67.0 released",
     "summary": "## [3.67.0](https://github.com/openai/openai-python/compare/v3.66.0...v3.67.0) (2026-12-11) ### Features * **api:** add GPT-6.3 Astra to Responses and Chat Completions ([ecdc740](https://github.com/openai/openai-python/c This matters most for product.",
@@ -909,7 +880,7 @@
   },
   {
     "id": "e1506d3786b8",
-    "rawIngestionId": "86de304f-9206-47ae-b442-3ae06099d126",
+    "rawIngestionId": "602a600d-092f-464d-a5b2-0e192467deec",
     "signalType": "release",
     "title": "openai/openai-python v3.65.0 released",
     "summary": "## [3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05) ### Features * **api:** group Completions usage and costs by completion window ([#4376](https://github.com/openai/openai-python/ This matters most for product.",
@@ -938,7 +909,7 @@
   },
   {
     "id": "b32295f8d9bd",
-    "rawIngestionId": "32e3e3e6-207b-478f-8516-272491f8f7e4",
+    "rawIngestionId": "78c99eae-1d8e-4b81-86b8-6415c5f4bb7b",
     "signalType": "release",
     "title": "huggingface/transformers v5.27.1 released",
     "summary": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Mov This matters most for business operations.",
@@ -959,8 +930,36 @@
     "status": "approved"
   },
   {
+    "id": "695bd94639f1",
+    "rawIngestionId": "7e6b75ab-f923-4cdb-a00e-86a3b3feaa27",
+    "signalType": "release",
+    "title": "langchain-ai/langchain langchain-openai==1.8.9 released",
+    "summary": "Changes since langchain-openai==1.8.8 test(openai): pin `test_tool_use` to Chat Completions (#42427) test(openai): replace retired gpt-5-nano integration model (#42426) release(openai): 1.8.9 (#42424) chore(core): bump L This matters most for engineering.",
+    "sourceName": "GitHub Releases",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
+    "publishedAt": "2026-12-12T00:52:04Z",
+    "vendors": [
+      "OpenAI"
+    ],
+    "technologies": [
+      "OpenAI"
+    ],
+    "industries": [
+      "Software"
+    ],
+    "functions": [
+      "engineering"
+    ],
+    "impactScore": 71,
+    "noveltyScore": 60,
+    "confidenceScore": 86,
+    "businessImpact": "This signal matters because it changes how teams in engineering can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where engineering outcomes can be measured week to week.",
+    "status": "approved"
+  },
+  {
     "id": "0bc3997adc4d",
-    "rawIngestionId": "c467df80-3d6f-41f0-b404-c2407a34469f",
+    "rawIngestionId": "e52d4e77-c4a3-43d8-bb37-ece24ad682a5",
     "signalType": "release",
     "title": "langchain-ai/langchain langchain-mistralai==1.2.1 released",
     "summary": "Changes since langchain-mistralai==1.2.0 release(mistralai): 1.2.1 (#42402) fix(mistralai): merge streamed tool call deltas at index 0 (#42399) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) chore(deps): This matters most for engineering.",
@@ -983,14 +982,14 @@
     "status": "approved"
   },
   {
-    "id": "9f1460126824",
-    "rawIngestionId": "09eee0c1-6200-43b2-93f0-1d17e0bf1b5d",
+    "id": "dd45c8ba0cb4",
+    "rawIngestionId": "0f051b2e-509e-42d0-8e6a-b337d751ea30",
     "signalType": "release",
-    "title": "langchain-ai/langchain langchain==1.6.0 released",
-    "summary": "Changes since langchain==1.5.3 release(langchain): 1.6.0 (#42378) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) feat(langchain): add native tool search mode (#42248) feat(langchain): search tools added  This matters most for engineering.",
+    "title": "langchain-ai/langchain langchain-fireworks==1.8.1 released",
+    "summary": "Changes since langchain-fireworks==1.8.0 release(fireworks): 1.8.1 (#42425) chore(model-profiles): refresh model profile data (#42395) chore(model-profiles): refresh model profile data (#42374) chore(core): bump LangSmit This matters most for engineering.",
     "sourceName": "GitHub Releases",
-    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
-    "publishedAt": "2026-12-10T21:20:06Z",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
+    "publishedAt": "2026-12-11T23:18:16Z",
     "vendors": [],
     "technologies": [],
     "industries": [
@@ -1007,15 +1006,17 @@
     "status": "approved"
   },
   {
-    "id": "e317eb4bd960",
-    "rawIngestionId": "c0094fab-5a95-4807-92b8-abd6bf337d49",
+    "id": "8a13c7e5847c",
+    "rawIngestionId": "604b2b49-24a5-452f-903a-a6df07d4fb28",
     "signalType": "release",
-    "title": "langchain-ai/langchain langchain-core==1.9.4 released",
-    "summary": "Changes since langchain-core==1.9.3 release(core): 1.9.4 (#42386) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) This matters most for engineering.",
+    "title": "langchain-ai/langchain langchain-anthropic==1.9.1 released",
+    "summary": "Changes since langchain-anthropic==1.9.0 release(anthropic): 1.9.1 (#42423) chore(core): bump LangSmith and LangGraph SDK minimums (#42383) feat(anthropic): require a finish signal by default on Anthropic's own API (#423 This matters most for engineering.",
     "sourceName": "GitHub Releases",
-    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
-    "publishedAt": "2026-12-10T21:01:39Z",
-    "vendors": [],
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1",
+    "publishedAt": "2026-12-11T23:07:59Z",
+    "vendors": [
+      "Anthropic"
+    ],
     "technologies": [],
     "industries": [
       "Software"
@@ -1032,7 +1033,7 @@
   },
   {
     "id": "0630835eb664",
-    "rawIngestionId": "2250bdb9-158b-45e2-8861-f80c803c575d",
+    "rawIngestionId": "dbe4e1df-d4b2-40f1-ae9b-8e1f6b883219",
     "signalType": "release",
     "title": "ollama/ollama v0.40.19 released",
     "summary": "## What's Changed * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881 * mlxrunner: compact Engram history buffers by @pdevine in https://gith This matters most for Software.",
@@ -1058,7 +1059,7 @@
   },
   {
     "id": "08a529371fac",
-    "rawIngestionId": "9dfa4b87-3d40-4ba3-9ff0-70df883571c6",
+    "rawIngestionId": "87dc3349-0c20-4c12-bfbe-8ad730f9e1b5",
     "signalType": "release",
     "title": "microsoft/vscode 1.150.0 released",
     "summary": "https://code.visualstudio.com/updates/v1_150 This matters most for engineering.",
@@ -1084,7 +1085,7 @@
   },
   {
     "id": "0397c267da19",
-    "rawIngestionId": "4143e97b-e7fc-483b-aad2-08059888463b",
+    "rawIngestionId": "bc979d38-cd82-4bc8-92f7-3cf5409f9a2e",
     "signalType": "release",
     "title": "microsoft/vscode 1.149.1 released",
     "summary": "https://code.visualstudio.com/updates/v1_149 This matters most for engineering.",
@@ -1110,7 +1111,7 @@
   },
   {
     "id": "3cf86356cb59",
-    "rawIngestionId": "942668ca-b941-42a4-a721-a0214076c604",
+    "rawIngestionId": "b563b058-f791-417a-82b6-605bcdef28d4",
     "signalType": "release",
     "title": "microsoft/vscode 1.149.0 released",
     "summary": "https://code.visualstudio.com/updates/v1_149 This matters most for engineering.",
@@ -1136,7 +1137,7 @@
   },
   {
     "id": "640a864ccf06",
-    "rawIngestionId": "dc61d53a-0455-4471-9fe8-711b5c896285",
+    "rawIngestionId": "7a978664-580b-4d3d-8c13-5d1e1d3abbdb",
     "signalType": "release",
     "title": "microsoft/vscode 1.148.0 released",
     "summary": "https://code.visualstudio.com/updates/v1_148 This matters most for engineering.",
@@ -1162,7 +1163,7 @@
   },
   {
     "id": "02f853e875a4",
-    "rawIngestionId": "f5215d65-df9d-440a-9972-a9d6949c61bd",
+    "rawIngestionId": "e72ea134-74f7-4e80-b9a3-467451ce0720",
     "signalType": "market_signal",
     "title": "Interview with Google Cloud CEO Thomas Kurian on Google's Enterprise AI Strategy",
     "summary": "Interview with Google Cloud CEO Thomas Kurian on Google's Enterprise AI Strategy This matters most for strategy.",
@@ -1188,7 +1189,7 @@
   },
   {
     "id": "abb62e50cca5",
-    "rawIngestionId": "2b251d6b-5ccf-4ebc-bd8a-a36fda7637a2",
+    "rawIngestionId": "1acf0dcc-f451-4157-a598-fb1dc8704d5d",
     "signalType": "market_signal",
     "title": "Most enterprise AI strategy is backwards",
     "summary": "Most enterprise AI strategy is backwards This matters most for strategy.",
@@ -1212,7 +1213,7 @@
   },
   {
     "id": "2a968bdf1c8d",
-    "rawIngestionId": "b4df9d73-33d9-466d-b555-8f3e359b676a",
+    "rawIngestionId": "d3ee9402-bc98-46b1-9e83-7a6a980aea8e",
     "signalType": "market_signal",
     "title": "Getting Enterprise AI Strategy Right",
     "summary": "Getting Enterprise AI Strategy Right This matters most for strategy.",
@@ -1236,7 +1237,7 @@
   },
   {
     "id": "65876fa82190",
-    "rawIngestionId": "7e21415e-6e94-4392-b17e-7998946717fc",
+    "rawIngestionId": "fe0e468b-4aaa-4dd6-aa29-b6553cd9a581",
     "signalType": "market_signal",
     "title": "Enterprise AI Strategy Must Start with Java, Not Python",
     "summary": "Enterprise AI Strategy Must Start with Java, Not Python This matters most for strategy.",
@@ -1260,13 +1261,37 @@
   },
   {
     "id": "3f93ee72a97b",
-    "rawIngestionId": "2a7e9758-be33-47d5-ab76-de98bf0748cc",
+    "rawIngestionId": "2ca1a98b-f50a-4bb8-b8e0-f696c56e817b",
     "signalType": "use_case_signal",
     "title": "Head of Analytics at Citi Explains Enterprise AI Strategy | CXOTalk 814",
     "summary": "Head of Analytics at Citi Explains Enterprise AI Strategy | CXOTalk 814 This matters most for strategy.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=NiHwQKy3ktU",
-    "publishedAt": "2026-12-11T23:06:28.771Z",
+    "publishedAt": "2026-12-12T21:52:51.657Z",
+    "vendors": [],
+    "technologies": [],
+    "industries": [
+      "Enterprise"
+    ],
+    "functions": [
+      "strategy"
+    ],
+    "impactScore": 75,
+    "noveltyScore": 60,
+    "confidenceScore": 74,
+    "businessImpact": "This signal matters because it changes how teams in strategy can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where strategy outcomes can be measured week to week.",
+    "status": "approved"
+  },
+  {
+    "id": "518185013934",
+    "rawIngestionId": "acf8a275-d986-47e6-b282-7baf73e0a08a",
+    "signalType": "use_case_signal",
+    "title": "Andrew Ng: Enterprise AI Strategy (with Landing AI) - CxOTalk #365",
+    "summary": "Andrew Ng: Enterprise AI Strategy (with Landing AI) - CxOTalk #365 This matters most for strategy.",
+    "sourceName": "YouTube/Bilibili",
+    "url": "https://www.youtube.com/watch?v=Y7fH2iT1m7Q",
+    "publishedAt": "2026-12-12T21:52:51.657Z",
     "vendors": [],
     "technologies": [],
     "industries": [
@@ -1284,7 +1309,7 @@
   },
   {
     "id": "c1382e94a092",
-    "rawIngestionId": "3ad3eb8e-9c6f-481c-80aa-b5611d6b6010",
+    "rawIngestionId": "7684ee01-f516-4d97-80f8-8c8b860cad7d",
     "signalType": "news",
     "title": "Introducing GPT‑6.3 Astra",
     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. This matters most for business operations.",
@@ -1304,7 +1329,7 @@
   },
   {
     "id": "1d51e813ea8e",
-    "rawIngestionId": "fd8fdee3-efc6-4df5-88e9-47d462cb6571",
+    "rawIngestionId": "b86feb3b-ce68-45e8-8232-826d792c1575",
     "signalType": "news",
     "title": "New updates to SynthID Detector",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the V This matters most for business operations.",
@@ -1328,7 +1353,7 @@
   },
   {
     "id": "214305d7dfce",
-    "rawIngestionId": "7d652706-73eb-4b7c-b8ac-100fa5809382",
+    "rawIngestionId": "564f0b00-6121-426a-ac9a-8f42ed11839d",
     "signalType": "news",
     "title": "Playground is expanding to more countries and languages around the world.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\">Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games wit This matters most for engineering.",
@@ -1356,7 +1381,7 @@
   },
   {
     "id": "ac8cee8ab347",
-    "rawIngestionId": "64a306cb-d76c-485d-bad6-63fe354b888c",
+    "rawIngestionId": "82d8d8ef-0545-48ec-a044-01e15f1381bf",
     "signalType": "use_case_signal",
     "title": "Search Live adds new visual responses for your voice conversations.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\">Google Search Live now delivers visual responses to support voice conversations. Get the deta This matters most for customer experience.",
@@ -1384,13 +1409,13 @@
   },
   {
     "id": "302d7593e9c9",
-    "rawIngestionId": "0e67b22c-ba14-420f-bf81-b9d73d7fac55",
+    "rawIngestionId": "5b997636-de79-42cc-945f-4a1ef900f10d",
     "signalType": "news",
     "title": "NewsDiscover our latest AI breakthroughs, projects, and updates",
     "summary": "NewsDiscover our latest AI breakthroughs, projects, and updates from Google DeepMind This matters most for business operations.",
     "sourceName": "Google DeepMind",
     "url": "https://deepmind.google/blog/",
-    "publishedAt": "2026-12-11T23:06:26.504Z",
+    "publishedAt": "2026-12-12T21:52:49.253Z",
     "vendors": [
       "Google",
       "Google DeepMind",
@@ -1408,7 +1433,7 @@
   },
   {
     "id": "e788e4c73a79",
-    "rawIngestionId": "5c87bb83-4d60-4554-a07d-8516330b44f9",
+    "rawIngestionId": "2c31d467-a2df-4ba7-963c-0f59d27f1ae1",
     "signalType": "use_case_signal",
     "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
     "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separa This matters most for product.",
@@ -1433,7 +1458,7 @@
   },
   {
     "id": "8084cc58da60",
-    "rawIngestionId": "39e71bde-dbdd-425e-8713-7acd6788a0ba",
+    "rawIngestionId": "ee80aa66-ddf9-43cb-b968-660f4f88edd3",
     "signalType": "market_signal",
     "title": "Show HN: OpenFlow – AI Agent Workflow Builder",
     "summary": "Show HN: OpenFlow – AI Agent Workflow Builder This matters most for operations.",
@@ -1457,7 +1482,7 @@
   },
   {
     "id": "60e873031ef2",
-    "rawIngestionId": "9ee4ca49-0cdb-41fc-8f71-1e8f6d4362fb",
+    "rawIngestionId": "56bc3f69-2063-4218-94d7-eecf12eca59f",
     "signalType": "market_signal",
     "title": "SnapState - Persistent state for AI agent workflows",
     "summary": "SnapState - Persistent state for AI agent workflows This matters most for operations.",
@@ -1481,7 +1506,7 @@
   },
   {
     "id": "97115b09a553",
-    "rawIngestionId": "b35f48a7-80ea-48ba-856c-b2c99b59bcff",
+    "rawIngestionId": "06359f4f-2641-4b34-92c0-fae41b5fb3ad",
     "signalType": "market_signal",
     "title": "Magma: A foundation model for multimodal AI agents",
     "summary": "Magma: A foundation model for multimodal AI agents This matters most for Research.",
@@ -1506,7 +1531,7 @@
   },
   {
     "id": "3ab24db143a7",
-    "rawIngestionId": "b1a65972-a438-4127-91e1-0233c44fcc6b",
+    "rawIngestionId": "d710a4fd-2ed5-4341-b298-7536316ed4d6",
     "signalType": "market_signal",
     "title": "Show HN: ML Blocks – Deploy multimodal AI workflows without code",
     "summary": "Hey everyone,<p>ML Blocks is a node-based workflow builder to create multi-modal AI workflows without writing any code.<p>You connect blocks that call various visual models like GPT4v, Segment Anything, Dino etc. along w This matters most for engineering.",
@@ -1536,13 +1561,13 @@
   },
   {
     "id": "b0d4fbd110bb",
-    "rawIngestionId": "e72abad7-aa9d-4e9b-8ada-2534082ac749",
+    "rawIngestionId": "e3094709-e9b3-4dce-840a-c1e02fcb9e02",
     "signalType": "use_case_signal",
     "title": "How to build n8n AI automation | what is Workflow automation",
     "summary": "How to build n8n AI automation | what is Workflow automation This matters most for operations.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=H5_WJxa74uE",
-    "publishedAt": "2026-12-11T23:06:26.795Z",
+    "publishedAt": "2026-12-12T21:52:49.638Z",
     "vendors": [],
     "technologies": [
       "workflow automation"
@@ -1562,13 +1587,13 @@
   },
   {
     "id": "8dbad18736af",
-    "rawIngestionId": "646941b8-d879-4ac3-b726-949b1aa7617d",
+    "rawIngestionId": "9a5b472a-21a3-4c01-9abf-9a16267eec10",
     "signalType": "use_case_signal",
     "title": "How to Use ChatGPT Work – AI Workflow Automation Guide 2026",
     "summary": "How to Use ChatGPT Work – AI Workflow Automation Guide 2026 This matters most for operations.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=lmFAhaTNiZQ",
-    "publishedAt": "2026-12-11T23:06:26.795Z",
+    "publishedAt": "2026-12-12T21:52:49.638Z",
     "vendors": [],
     "technologies": [
       "workflow automation"
@@ -1587,58 +1612,41 @@
     "status": "approved"
   },
   {
-    "id": "e18f386e161e",
-    "rawIngestionId": "32602106-6f2e-4582-8fe0-e0ce4f739bbb",
+    "id": "5daa14f6ccf1",
+    "rawIngestionId": "2066f049-b4c7-4858-91f1-1be835502179",
     "signalType": "use_case_signal",
-    "title": "4 AI Agents To Automate 99% Of Your Life",
-    "summary": "4 AI Agents To Automate 99% Of Your Life This matters most for business operations.",
+    "title": "AI Workflow Automation: How to Automate Your Business with Taskade AI Agents",
+    "summary": "AI Workflow Automation: How to Automate Your Business with Taskade AI Agents This matters most for operations.",
     "sourceName": "YouTube/Bilibili",
-    "url": "https://www.youtube.com/watch?v=TL8V41Ea6oM",
-    "publishedAt": "2026-12-11T23:06:26.795Z",
+    "url": "https://www.youtube.com/watch?v=RdN7de9hJI0",
+    "publishedAt": "2026-12-12T21:52:49.638Z",
     "vendors": [],
     "technologies": [
-      "agents"
+      "agents",
+      "workflow automation"
     ],
-    "industries": [],
-    "functions": [],
+    "industries": [
+      "Enterprise"
+    ],
+    "functions": [
+      "operations"
+    ],
     "impactScore": 73,
     "noveltyScore": 60,
     "confidenceScore": 74,
-    "businessImpact": "This signal matters because it changes how teams in business operations can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where business operations outcomes can be measured week to week.",
+    "businessImpact": "This signal matters because it changes how teams in operations can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where operations outcomes can be measured week to week.",
     "status": "approved"
   },
   {
     "id": "44d61970eed3",
-    "rawIngestionId": "fe30e156-29d9-43ee-bdc3-7bb6faf6d4cf",
+    "rawIngestionId": "85e7e538-95ed-4c5b-90ea-9b9eedaf699a",
     "signalType": "use_case_signal",
     "title": "3 ways to read an ML research paper | Explained by MIT PhD researcher",
     "summary": "3 ways to read an ML research paper | Explained by MIT PhD researcher This matters most for Research.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=RjG689EwG5g",
-    "publishedAt": "2026-12-11T23:06:27.499Z",
-    "vendors": [],
-    "technologies": [],
-    "industries": [
-      "Research"
-    ],
-    "functions": [],
-    "impactScore": 70,
-    "noveltyScore": 66,
-    "confidenceScore": 74,
-    "businessImpact": "This signal matters because it changes how teams in Research can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where Research outcomes can be measured week to week.",
-    "status": "approved"
-  },
-  {
-    "id": "6fd8df204f54",
-    "rawIngestionId": "baf4c594-8d67-45ac-aec7-d21bb27cd0c5",
-    "signalType": "use_case_signal",
-    "title": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough)",
-    "summary": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough) This matters most for Research.",
-    "sourceName": "YouTube/Bilibili",
-    "url": "https://www.youtube.com/watch?v=YdpFu6Fkr58",
-    "publishedAt": "2026-12-11T23:06:27.499Z",
+    "publishedAt": "2026-12-12T21:52:50.348Z",
     "vendors": [],
     "technologies": [],
     "industries": [
@@ -1654,13 +1662,57 @@
   },
   {
     "id": "ee9d4ab3f3cf",
-    "rawIngestionId": "033995f4-0527-40d1-b78c-b3be0210497f",
+    "rawIngestionId": "bccc60ae-eab8-4ae2-813b-8815706d8f91",
     "signalType": "use_case_signal",
     "title": "10 Papers Every Future AI Engineer Must Read",
     "summary": "10 Papers Every Future AI Engineer Must Read This matters most for Research.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=v8WAV_y5iIQ",
-    "publishedAt": "2026-12-11T23:06:27.499Z",
+    "publishedAt": "2026-12-12T21:52:50.348Z",
+    "vendors": [],
+    "technologies": [],
+    "industries": [
+      "Research"
+    ],
+    "functions": [],
+    "impactScore": 70,
+    "noveltyScore": 66,
+    "confidenceScore": 74,
+    "businessImpact": "This signal matters because it changes how teams in Research can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where Research outcomes can be measured week to week.",
+    "status": "approved"
+  },
+  {
+    "id": "6fd8df204f54",
+    "rawIngestionId": "7f060135-28c1-4a29-8a3d-d0190ea383a0",
+    "signalType": "use_case_signal",
+    "title": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough)",
+    "summary": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough) This matters most for Research.",
+    "sourceName": "YouTube/Bilibili",
+    "url": "https://www.youtube.com/watch?v=YdpFu6Fkr58",
+    "publishedAt": "2026-12-12T21:52:50.348Z",
+    "vendors": [],
+    "technologies": [],
+    "industries": [
+      "Research"
+    ],
+    "functions": [],
+    "impactScore": 70,
+    "noveltyScore": 66,
+    "confidenceScore": 74,
+    "businessImpact": "This signal matters because it changes how teams in Research can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where Research outcomes can be measured week to week.",
+    "status": "approved"
+  },
+  {
+    "id": "8eab10d76c8d",
+    "rawIngestionId": "f0011d9e-e9f3-4285-ac00-00fee1421471",
+    "signalType": "use_case_signal",
+    "title": "AI Papers Academy",
+    "summary": "AI Papers Academy This matters most for Research.",
+    "sourceName": "YouTube/Bilibili",
+    "url": "https://www.youtube.com/watch?v=UCjqDDqUh1DgjrlNjLR5p8nw",
+    "publishedAt": "2026-12-12T21:52:50.348Z",
     "vendors": [],
     "technologies": [],
     "industries": [
@@ -1676,13 +1728,13 @@
   },
   {
     "id": "e7d45580b2c2",
-    "rawIngestionId": "8e50a0d7-527a-4b2b-8f21-dd09407c42b9",
+    "rawIngestionId": "cb72f520-c043-485f-9b55-e34be6a4a845",
     "signalType": "news",
     "title": "Announcements",
     "summary": "Announcements from Anthropic This matters most for business operations.",
     "sourceName": "Anthropic",
     "url": "https://www.anthropic.com/news/announcements",
-    "publishedAt": "2026-12-11T23:06:26.262Z",
+    "publishedAt": "2026-12-12T21:52:49.149Z",
     "vendors": [
       "Anthropic"
     ],
@@ -1698,13 +1750,13 @@
   },
   {
     "id": "4b8e602767bb",
-    "rawIngestionId": "3aec1d5a-13a4-4e09-8221-ac5719500ba9",
+    "rawIngestionId": "eec511cd-d705-4a72-b265-33bd9e582dcf",
     "signalType": "news",
     "title": "Features",
     "summary": "Features from Anthropic This matters most for product.",
     "sourceName": "Anthropic",
     "url": "https://www.anthropic.com/news/features",
-    "publishedAt": "2026-12-11T23:06:26.262Z",
+    "publishedAt": "2026-12-12T21:52:49.150Z",
     "vendors": [
       "Anthropic"
     ],
@@ -1722,7 +1774,7 @@
   },
   {
     "id": "c09cb5f6f1c0",
-    "rawIngestionId": "2dd39323-20ba-4d20-b834-21d0997d5b7f",
+    "rawIngestionId": "8d5cfb6e-fee5-4f11-919e-de610a9870fa",
     "signalType": "use_case_signal",
     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users. This matters most for engineering.",
@@ -1746,7 +1798,7 @@
   },
   {
     "id": "f37befdf87c8",
-    "rawIngestionId": "4e25cb00-a13c-412f-a99e-24e83a952189",
+    "rawIngestionId": "cf7826af-8cce-4f1e-b873-630e03d79c3c",
     "signalType": "news",
     "title": "Investing in San Francisco",
     "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground. This matters most for business operations.",
@@ -1770,7 +1822,7 @@
   },
   {
     "id": "cb6b25fa87a2",
-    "rawIngestionId": "6cf92d1f-788d-481e-82b6-377f5c879f76",
+    "rawIngestionId": "c1ae8314-fd49-4431-9f99-ea24424d5cf1",
     "signalType": "news",
     "title": "Honoring human rights defenders",
     "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns. This matters most for engineering.",
@@ -1798,7 +1850,7 @@
   },
   {
     "id": "715239ffa4e0",
-    "rawIngestionId": "6250e3c7-53bf-4678-857b-b391efd9ed0a",
+    "rawIngestionId": "7ad12e9b-1781-4f77-bf75-bab8fb63d750",
     "signalType": "news",
     "title": "Additional privacy information for Australian users",
     "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users. This matters most for customer experience.",
@@ -1824,7 +1876,7 @@
   },
   {
     "id": "316b072bc16b",
-    "rawIngestionId": "bbbd8e1f-6a22-4ffe-9c68-3925009c2b49",
+    "rawIngestionId": "40046dc5-8dc3-41bd-9294-820f8b41c190",
     "signalType": "news",
     "title": "Reconstructing molecular structures with AI",
     "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures. This matters most for business operations.",
@@ -1848,7 +1900,7 @@
   },
   {
     "id": "014560a7e169",
-    "rawIngestionId": "c18629a1-2173-4bbc-be68-7ca6a4ec6e42",
+    "rawIngestionId": "1c2001a9-2751-4380-94bc-863784b7bdc9",
     "signalType": "use_case_signal",
     "title": "Our work with the Farm Bureau to support U.S. farmers",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\">We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, a This matters most for customer experience.",
@@ -1876,13 +1928,13 @@
   },
   {
     "id": "7d5e8ef9f5e7",
-    "rawIngestionId": "c38e1363-285a-4704-8103-7327169f5374",
+    "rawIngestionId": "c64db14a-2751-4592-a9eb-a17b5ea741cf",
     "signalType": "news",
     "title": "AlphaEarthMap our planet in unprecedented detail",
     "summary": "AlphaEarthMap our planet in unprecedented detail from Google DeepMind This matters most for business operations.",
     "sourceName": "Google DeepMind",
     "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
-    "publishedAt": "2026-12-11T23:06:26.504Z",
+    "publishedAt": "2026-12-12T21:52:49.253Z",
     "vendors": [
       "Google",
       "Google DeepMind",
@@ -1900,13 +1952,13 @@
   },
   {
     "id": "f29c6d1a3de0",
-    "rawIngestionId": "192be3e1-1740-46bf-ad27-074dec7c39dc",
+    "rawIngestionId": "93b5cca2-bcfc-40ce-9814-67955bd1da2b",
     "signalType": "news",
     "title": "AlphaEvolveDesign advanced algorithms for math and applications in computing",
     "summary": "AlphaEvolveDesign advanced algorithms for math and applications in computing from Google DeepMind This matters most for business operations.",
     "sourceName": "Google DeepMind",
     "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
-    "publishedAt": "2026-12-11T23:06:26.504Z",
+    "publishedAt": "2026-12-12T21:52:49.253Z",
     "vendors": [
       "Google",
       "Google DeepMind",
@@ -1924,7 +1976,7 @@
   },
   {
     "id": "e67b9bc863ab",
-    "rawIngestionId": "b1b66ea0-d84c-4c7d-adef-fa10851ed545",
+    "rawIngestionId": "ece03ae2-aac7-47b5-b7d0-ce193a75d0f4",
     "signalType": "news",
     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
     "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? This matters most for Manufacturing.",
@@ -1946,7 +1998,7 @@
   },
   {
     "id": "c465dbd9ae98",
-    "rawIngestionId": "defad384-a91e-4c5d-b717-473a1cbf6bd8",
+    "rawIngestionId": "d426a142-79e7-42f2-b51a-9c0d064ae476",
     "signalType": "news",
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "summary": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets This matters most for business operations.",
@@ -1968,7 +2020,7 @@
   },
   {
     "id": "17a42a282edd",
-    "rawIngestionId": "761b17fc-a64e-4876-a5bc-1e3d09bbcaaf",
+    "rawIngestionId": "d30329e1-156f-421f-8e9d-7c24df6387f7",
     "signalType": "news",
     "title": "The Open Data Behind Nemotron Models",
     "summary": "The Open Data Behind Nemotron Models This matters most for business operations.",
@@ -1988,7 +2040,7 @@
   },
   {
     "id": "7a120327626a",
-    "rawIngestionId": "de70c3e9-0dbf-4f03-8ccf-252ec2813b41",
+    "rawIngestionId": "5eb6685a-0cef-4baa-96e5-f40dee6b2a96",
     "signalType": "news",
     "title": "Training the next Olmo with Google Cloud TPUs",
     "summary": "Training the next Olmo with Google Cloud TPUs This matters most for business operations.",
@@ -2010,7 +2062,7 @@
   },
   {
     "id": "1f608a3b85bf",
-    "rawIngestionId": "eabf5a7d-eb31-4269-b994-aa60283d9967",
+    "rawIngestionId": "cbbaab4a-f25d-4043-a8f7-5eb8f803e64e",
     "signalType": "news",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU This matters most for business operations.",
@@ -2030,7 +2082,7 @@
   },
   {
     "id": "306b99818e3f",
-    "rawIngestionId": "d027010d-f693-4b5f-b465-15af8f8facc5",
+    "rawIngestionId": "87097484-418c-41ba-a3d9-aa0ec8fc0a8e",
     "signalType": "news",
     "title": "Phonon TTS now speaks 15 languages",
     "summary": "Phonon TTS now speaks 15 languages This matters most for business operations.",
@@ -2050,7 +2102,7 @@
   },
   {
     "id": "648a9c14ab74",
-    "rawIngestionId": "804b827f-50fc-4ae8-b2bd-0aac9b92b59a",
+    "rawIngestionId": "43378bd7-967f-4731-b00b-f5cb8bbd9790",
     "signalType": "news",
     "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
     "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restri This matters most for engineering.",
@@ -2076,7 +2128,7 @@
   },
   {
     "id": "81ae556567f2",
-    "rawIngestionId": "57128d99-c04c-457f-86fa-ee7da76f7cc1",
+    "rawIngestionId": "38c086b0-c9b5-493f-9f0e-ebc3ca64709c",
     "signalType": "news",
     "title": "Visual Studio Code 1.151 (Insiders)",
     "summary": "<p>Learn what's new in Visual Studio Code 1.151 (Insiders)</p> <p><a href=\"https://code.visualstudio.com/updates/v1_151\">Read the full article</a></p> This matters most for engineering.",
@@ -2100,7 +2152,7 @@
   },
   {
     "id": "1ff6d6128a6d",
-    "rawIngestionId": "ba629db7-76cf-4070-8901-b48e27451dbe",
+    "rawIngestionId": "5ea861c8-64ea-4918-9446-c5a074416006",
     "signalType": "news",
     "title": "Visual Studio Code 1.150",
     "summary": "<p>Learn what's new in Visual Studio Code 1.150</p> <p><a href=\"https://code.visualstudio.com/updates/v1_150\">Read the full article</a></p> This matters most for engineering.",
@@ -2124,7 +2176,7 @@
   },
   {
     "id": "ddd41f23019f",
-    "rawIngestionId": "4efbb635-e7d9-4637-b504-e4182b766e53",
+    "rawIngestionId": "c5d78f53-f700-4b75-972e-9f51186e8e24",
     "signalType": "news",
     "title": "Visual Studio Code 1.149",
     "summary": "<p>Learn what's new in Visual Studio Code 1.149</p> <p><a href=\"https://code.visualstudio.com/updates/v1_149\">Read the full article</a></p> This matters most for engineering.",
@@ -2148,7 +2200,7 @@
   },
   {
     "id": "cccbc6b7d1db",
-    "rawIngestionId": "eb5b3daf-306b-45ff-9661-80c52d47a27e",
+    "rawIngestionId": "c428012d-295d-4566-a96d-d2342b88622d",
     "signalType": "tool_update",
     "title": "Technical report on the unified GitHub Copilot inline suggestions model",
     "summary": "<p>Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model.</p> <p><a href=\"https://code.visualstudio.com/blogs/2026/12/01/technical-repo This matters most for engineering.",
@@ -2177,7 +2229,7 @@
   },
   {
     "id": "054a6eca7f41",
-    "rawIngestionId": "9b84db93-3718-4700-ba99-763244b69447",
+    "rawIngestionId": "9e5d5688-ae18-4d52-a840-58dd76e83411",
     "signalType": "news",
     "title": "Visual Studio Code 1.148",
     "summary": "<p>Learn what's new in Visual Studio Code 1.148</p> <p><a href=\"https://code.visualstudio.com/updates/v1_148\">Read the full article</a></p> This matters most for engineering.",
@@ -2201,7 +2253,7 @@
   },
   {
     "id": "54b151f90ae7",
-    "rawIngestionId": "3ec53c58-c1ca-414f-a19d-69a2a7b19978",
+    "rawIngestionId": "1f66b223-a24f-4ec5-9328-d29bb527943c",
     "signalType": "tool_update",
     "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
     "summary": "<p>How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one.</p> <p><a href=\"https://code.visualstudio.com/blogs/2026/12/10/vscode-s This matters most for engineering.",
@@ -2227,7 +2279,7 @@
   },
   {
     "id": "7b87bf879aeb",
-    "rawIngestionId": "9f4d0610-2de8-4514-ae36-45b499a1ee91",
+    "rawIngestionId": "7d675c8c-c32b-4341-bf8f-00ea23649476",
     "signalType": "market_signal",
     "title": "Magistral — the first reasoning model by Mistral AI",
     "summary": "Magistral — the first reasoning model by Mistral AI This matters most for Research.",
@@ -2251,7 +2303,7 @@
   },
   {
     "id": "316b55c64875",
-    "rawIngestionId": "133fb956-9356-4d60-a21d-1267cd2c9234",
+    "rawIngestionId": "696a98ce-6bc3-4ca5-8b4d-5cab6b6fd0bb",
     "signalType": "market_signal",
     "title": "Kimi K2 Thinking, a SOTA open-source trillion-parameter reasoning model",
     "summary": "Kimi K2 Thinking, a SOTA open-source trillion-parameter reasoning model This matters most for Research.",
@@ -2275,7 +2327,7 @@
   },
   {
     "id": "f9e9d40e2a88",
-    "rawIngestionId": "c64cb4f0-38d8-4a56-a85e-527121e7e6e7",
+    "rawIngestionId": "f2093d24-27e2-43a9-8dee-f69d78564967",
     "signalType": "market_signal",
     "title": "Sebastian Raschka's from-scratch video course on building reasoning models",
     "summary": "Sebastian Raschka's from-scratch video course on building reasoning models This matters most for Research.",
@@ -2300,7 +2352,7 @@
   },
   {
     "id": "1893eb91b8ec",
-    "rawIngestionId": "35eee456-fbab-4461-8c8a-29ad10e9cf2d",
+    "rawIngestionId": "8fbda90d-a638-4c28-84be-dcb851caea2b",
     "signalType": "market_signal",
     "title": "The Illusion of Thinking: Strengths and limitations of reasoning models [pdf]",
     "summary": "The Illusion of Thinking: Strengths and limitations of reasoning models [pdf] This matters most for Research.",
@@ -2324,7 +2376,7 @@
   },
   {
     "id": "3ab555cf3023",
-    "rawIngestionId": "320822e8-dc06-4014-a41a-37918ee3bcf4",
+    "rawIngestionId": "475b1735-b849-41d5-a1a2-170af52ea841",
     "signalType": "market_signal",
     "title": "SeamlessM4T, a Multimodal AI Model for Speech and Text Translation",
     "summary": "SeamlessM4T, a Multimodal AI Model for Speech and Text Translation This matters most for Research.",
@@ -2348,7 +2400,7 @@
   },
   {
     "id": "50f2b2633a5d",
-    "rawIngestionId": "1d6c82f3-6818-4ae8-9118-b05298149798",
+    "rawIngestionId": "1da17b9d-e508-4438-a4e3-ecca0b832da1",
     "signalType": "market_signal",
     "title": "Pythia: Open-source framework for multimodal AI models",
     "summary": "Pythia: Open-source framework for multimodal AI models This matters most for engineering.",
@@ -2374,14 +2426,14 @@
     "status": "approved"
   },
   {
-    "id": "db0b968e1ec4",
-    "rawIngestionId": "641de19e-c06f-4fb4-b87d-7c59c6a28aaf",
+    "id": "705da3bff951",
+    "rawIngestionId": "c3c3f789-3a97-4608-b221-0601c9ef9959",
     "signalType": "use_case_signal",
-    "title": "How to Build & Sell AI Automations: Ultimate Beginner’s Guide",
-    "summary": "How to Build & Sell AI Automations: Ultimate Beginner’s Guide This matters most for operations.",
+    "title": "The Ultimate Beginner’s Guide to AI Automation",
+    "summary": "The Ultimate Beginner’s Guide to AI Automation This matters most for operations.",
     "sourceName": "YouTube/Bilibili",
-    "url": "https://www.youtube.com/watch?v=5TxSqvPbnWw",
-    "publishedAt": "2026-12-11T23:06:26.795Z",
+    "url": "https://www.youtube.com/watch?v=jAFW2uaLq-U",
+    "publishedAt": "2026-12-12T21:52:49.638Z",
     "vendors": [],
     "technologies": [],
     "industries": [],
@@ -2396,36 +2448,14 @@
     "status": "approved"
   },
   {
-    "id": "2b46f413721f",
-    "rawIngestionId": "da9df7db-8f0c-4bbb-80f3-b7f010a4f1ae",
-    "signalType": "use_case_signal",
-    "title": "How does AI actually work? Transformers explained",
-    "summary": "How does AI actually work? Transformers explained This matters most for business operations.",
-    "sourceName": "YouTube/Bilibili",
-    "url": "https://www.youtube.com/watch?v=U2hZFMVNSE0",
-    "publishedAt": "2026-12-11T23:06:27.499Z",
-    "vendors": [],
-    "technologies": [
-      "Transformers"
-    ],
-    "industries": [],
-    "functions": [],
-    "impactScore": 65,
-    "noveltyScore": 60,
-    "confidenceScore": 74,
-    "businessImpact": "This signal matters because it changes how teams in business operations can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where business operations outcomes can be measured week to week.",
-    "status": "approved"
-  },
-  {
     "id": "9fa3a2dc68c4",
-    "rawIngestionId": "bc79a229-e6bd-4399-9df7-31d10bf6eeaf",
+    "rawIngestionId": "0729a0c7-8d8c-4771-8c96-5617dc8ab610",
     "signalType": "use_case_signal",
     "title": "What Are Large Reasoning Models (LRMs)? Smarter AI Beyond LLMs",
     "summary": "What Are Large Reasoning Models (LRMs)? Smarter AI Beyond LLMs This matters most for Research.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=enLbj0igyx4",
-    "publishedAt": "2026-12-11T23:06:28.111Z",
+    "publishedAt": "2026-12-12T21:52:50.988Z",
     "vendors": [],
     "technologies": [
       "reasoning"
@@ -2443,13 +2473,13 @@
   },
   {
     "id": "d6a270ccdfd2",
-    "rawIngestionId": "531917f6-6a03-403f-90a9-198edd1d39c4",
+    "rawIngestionId": "1069050e-f5db-4e79-9674-d08eccf584b0",
     "signalType": "use_case_signal",
     "title": "Keynote: Olmo-Thinking: Training a Fully Open Reasoning Model - Nathan Lambert",
     "summary": "Keynote: Olmo-Thinking: Training a Fully Open Reasoning Model - Nathan Lambert This matters most for Research.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=uolCS_94c4A",
-    "publishedAt": "2026-12-11T23:06:28.111Z",
+    "publishedAt": "2026-12-12T21:52:50.988Z",
     "vendors": [],
     "technologies": [
       "reasoning"
@@ -2467,13 +2497,13 @@
   },
   {
     "id": "08efdf37e36a",
-    "rawIngestionId": "339ee4a9-2c2c-4574-b4c6-d64325cbabb5",
+    "rawIngestionId": "f97b4477-9de5-43c1-a83f-53eeaa58c485",
     "signalType": "use_case_signal",
     "title": "How Reasoning LLMs Like GPT-5 Are Built?",
     "summary": "How Reasoning LLMs Like GPT-5 Are Built? This matters most for business operations.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=r_pU9ZDyAO8",
-    "publishedAt": "2026-12-11T23:06:28.111Z",
+    "publishedAt": "2026-12-12T21:52:50.988Z",
     "vendors": [],
     "technologies": [
       "reasoning"
@@ -2488,60 +2518,38 @@
     "status": "approved"
   },
   {
-    "id": "0d780c0accb3",
-    "rawIngestionId": "7c5ff8be-0670-4fc8-9885-a832a16b1c6b",
+    "id": "fa257e02e458",
+    "rawIngestionId": "782111b5-7c38-432f-9cec-bd4c32fbdf33",
     "signalType": "use_case_signal",
-    "title": "How do thinking and reasoning models work?",
-    "summary": "How do thinking and reasoning models work? This matters most for Research.",
+    "title": "Meta's Reasoning AI Model... Reasons Without Using Words?",
+    "summary": "Meta's Reasoning AI Model... Reasons Without Using Words? This matters most for business operations.",
     "sourceName": "YouTube/Bilibili",
-    "url": "https://www.youtube.com/watch?v=xCRvOUykOX0",
-    "publishedAt": "2026-12-11T23:06:28.111Z",
-    "vendors": [],
+    "url": "https://www.youtube.com/watch?v=qhYQ20TbtJ8",
+    "publishedAt": "2026-12-12T21:52:50.988Z",
+    "vendors": [
+      "Meta"
+    ],
     "technologies": [
       "reasoning"
     ],
-    "industries": [
-      "Research"
-    ],
+    "industries": [],
     "functions": [],
     "impactScore": 65,
     "noveltyScore": 60,
     "confidenceScore": 74,
-    "businessImpact": "This signal matters because it changes how teams in Research can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where Research outcomes can be measured week to week.",
+    "businessImpact": "This signal matters because it changes how teams in business operations can structure AI-assisted execution, evaluation, or governance.",
+    "implementationHint": "Start by testing this signal in one repeatable workflow where business operations outcomes can be measured week to week.",
     "status": "approved"
   },
   {
     "id": "743f7a986394",
-    "rawIngestionId": "dff7b7c4-5ea2-40c1-b46d-7f786d14abb0",
+    "rawIngestionId": "1cdc877a-4e55-46fb-9afd-124a6dc89850",
     "signalType": "use_case_signal",
     "title": "Creating an AI Strategy for Your Company",
     "summary": "Creating an AI Strategy for Your Company This matters most for strategy.",
     "sourceName": "YouTube/Bilibili",
     "url": "https://www.youtube.com/watch?v=lAHk8YK1PjE",
-    "publishedAt": "2026-12-11T23:06:28.770Z",
-    "vendors": [],
-    "technologies": [],
-    "industries": [],
-    "functions": [
-      "strategy"
-    ],
-    "impactScore": 65,
-    "noveltyScore": 60,
-    "confidenceScore": 74,
-    "businessImpact": "This signal matters because it changes how teams in strategy can structure AI-assisted execution, evaluation, or governance.",
-    "implementationHint": "Start by testing this signal in one repeatable workflow where strategy outcomes can be measured week to week.",
-    "status": "approved"
-  },
-  {
-    "id": "33e9577eaa39",
-    "rawIngestionId": "6d4853ad-6524-4072-b1c9-37b158747d1d",
-    "signalType": "use_case_signal",
-    "title": "Integrating Generative AI Into Business Strategy: Dr. George Westerman",
-    "summary": "Integrating Generative AI Into Business Strategy: Dr. George Westerman This matters most for strategy.",
-    "sourceName": "YouTube/Bilibili",
-    "url": "https://www.youtube.com/watch?v=9RvWcXVaAng",
-    "publishedAt": "2026-12-11T23:06:28.771Z",
+    "publishedAt": "2026-12-12T21:52:51.657Z",
     "vendors": [],
     "technologies": [],
     "industries": [],
