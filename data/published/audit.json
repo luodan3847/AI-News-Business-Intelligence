@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:08:41.786Z",
+  "generatedAt": "2026-12-16T02:05:53.161Z",
   "passed": true,
   "summary": {
     "signalCount": 97,
@@ -7,7 +7,7 @@
     "predictionCount": 15,
     "reportCount": 4,
     "distinctSources": 10,
-    "distinctThemes": 9,
+    "distinctThemes": 8,
     "distinctFunctions": 6,
     "distinctIndustries": 7
   },
@@ -57,11 +57,11 @@
     "signalTypes": [
       {
         "name": "release",
-        "count": 29
+        "count": 30
       },
       {
         "name": "news",
-        "count": 29
+        "count": 30
       },
       {
         "name": "use_case_signal",
@@ -73,21 +73,21 @@
       },
       {
         "name": "tool_update",
-        "count": 4
+        "count": 2
       }
     ],
     "signalFunctions": [
       {
         "name": "strategy",
-        "count": 39
+        "count": 42
       },
       {
         "name": "engineering",
-        "count": 28
+        "count": 24
       },
       {
         "name": "operations",
-        "count": 11
+        "count": 13
       },
       {
         "name": "product",
@@ -95,7 +95,7 @@
       },
       {
         "name": "customer_experience",
-        "count": 6
+        "count": 5
       },
       {
         "name": "risk",
@@ -104,11 +104,11 @@
     ],
     "signalIndustries": [
       {
-        "name": "Software",
-        "count": 29
+        "name": "Enterprise",
+        "count": 28
       },
       {
-        "name": "Enterprise",
+        "name": "Software",
         "count": 26
       },
       {
@@ -121,10 +121,10 @@
       },
       {
         "name": "Manufacturing",
-        "count": 2
+        "count": 3
       },
       {
-        "name": "Healthcare",
+        "name": "Education",
         "count": 1
       },
       {
@@ -147,48 +147,44 @@
       },
       {
         "name": "Customer Operations",
-        "count": 9
+        "count": 7
+      },
+      {
+        "name": "Workflow Orchestration",
+        "count": 6
       },
       {
         "name": "Executive Intelligence",
         "count": 5
       },
       {
-        "name": "Workflow Orchestration",
-        "count": 4
-      },
-      {
         "name": "Multimodal Operations",
-        "count": 2
+        "count": 3
       },
       {
         "name": "Governance and Controls",
-        "count": 1
-      },
-      {
-        "name": "Knowledge Systems",
         "count": 1
       }
     ],
     "useCaseIndustries": [
       {
-        "name": "Software",
-        "count": 7
+        "name": "Enterprise",
+        "count": 6
       },
       {
-        "name": "Enterprise",
+        "name": "Software",
         "count": 4
       },
       {
-        "name": "SaaS",
-        "count": 3
-      },
-      {
         "name": "Research",
-        "count": 3
+        "count": 4
       },
       {
         "name": "Support",
+        "count": 3
+      },
+      {
+        "name": "SaaS",
         "count": 2
       },
       {
@@ -204,7 +200,7 @@
         "count": 1
       },
       {
-        "name": "Marketing",
+        "name": "Financial Services",
         "count": 1
       },
       {
@@ -214,11 +210,11 @@
     ],
     "useCaseFunctions": [
       {
-        "name": "operations",
-        "count": 5
+        "name": "strategy",
+        "count": 7
       },
       {
-        "name": "strategy",
+        "name": "operations",
         "count": 5
       },
       {
@@ -226,16 +222,16 @@
         "count": 4
       },
       {
-        "name": "engineering",
-        "count": 4
-      },
-      {
         "name": "customer_experience",
         "count": 3
       },
       {
-        "name": "product",
+        "name": "engineering",
         "count": 3
+      },
+      {
+        "name": "product",
+        "count": 2
       }
     ],
     "predictionImpactAreas": [
