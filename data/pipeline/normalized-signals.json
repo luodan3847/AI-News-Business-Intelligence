@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T16:55:41.182Z",
+  "generatedAt": "2026-12-17T12:42:46.094Z",
   "itemCount": 97,
   "items": [
     {
       "id": "e7d45580b2c2",
-      "rawIngestionId": "75eb054b-a5a1-4c71-8386-21a329188f96",
+      "rawIngestionId": "b9c33be5-6010-40c6-ba88-a551cba0cb4a",
       "signalType": "news",
       "title": "Announcements",
       "summary": "Announcements from Anthropic",
       "sourceName": "Anthropic",
       "url": "https://www.anthropic.com/news/announcements",
-      "publishedAt": "2026-12-16T16:55:37.733Z",
+      "publishedAt": "2026-12-17T12:42:41.527Z",
       "vendors": [
         "Anthropic"
       ],
@@ -26,13 +26,13 @@
     },
     {
       "id": "b0567129d268",
-      "rawIngestionId": "c00b8547-b5ef-4309-b226-5e51925064cc",
+      "rawIngestionId": "e6fc7967-9a62-4589-ab71-c02c6c3fbc52",
       "signalType": "release",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
       "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptographyWe're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while t",
       "sourceName": "Anthropic",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "publishedAt": "2026-12-16T16:55:37.733Z",
+      "publishedAt": "2026-12-17T12:42:41.528Z",
       "vendors": [
         "Anthropic",
         "OpenAI"
@@ -56,13 +56,13 @@
     },
     {
       "id": "c147ea1a3236",
-      "rawIngestionId": "c5521ca0-7d2f-429f-a581-5a1665de0da7",
+      "rawIngestionId": "053788c2-46d4-4280-a0bf-8cea6fcec4d2",
       "signalType": "news",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "summary": "Updating the alignment and AI R&D risk assessments from our August Risk ReportWe’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and develop",
       "sourceName": "Anthropic",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "publishedAt": "2026-12-16T16:55:37.733Z",
+      "publishedAt": "2026-12-17T12:42:41.528Z",
       "vendors": [
         "Anthropic"
       ],
@@ -83,11 +83,41 @@
       "status": "draft"
     },
     {
+      "id": "e1b512f2b9a6",
+      "rawIngestionId": "8fababfc-c637-43fb-a1d7-f4243f15474c",
+      "signalType": "use_case_signal",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+      "sourceName": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "vendors": [
+        "OpenAI"
+      ],
+      "technologies": [
+        "OpenAI"
+      ],
+      "industries": [
+        "Software",
+        "Enterprise"
+      ],
+      "functions": [
+        "engineering",
+        "operations"
+      ],
+      "impactScore": 73,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
       "id": "bf6c458d9f57",
-      "rawIngestionId": "fee64b2e-2aa8-4419-94fd-45aecf77a7f0",
+      "rawIngestionId": "cb455fe9-aa68-43b7-99d2-2277b20ce98a",
       "signalType": "news",
       "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
       "sourceName": "OpenAI",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "publishedAt": "2026-12-16T00:00:00.000Z",
@@ -111,11 +141,53 @@
       "status": "draft"
     },
     {
+      "id": "bd085e2208ce",
+      "rawIngestionId": "fe008fd4-9a58-4013-8f8f-f2a0a679b0d5",
+      "signalType": "use_case_signal",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+      "sourceName": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "vendors": [],
+      "technologies": [],
+      "industries": [],
+      "functions": [
+        "risk"
+      ],
+      "impactScore": 65,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "9fd76d877d91",
+      "rawIngestionId": "f0f4bd7a-650d-4ef8-a9f8-ee4dda46eeee",
+      "signalType": "news",
+      "title": "The judgement bubble",
+      "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+      "sourceName": "OpenAI",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "vendors": [],
+      "technologies": [],
+      "industries": [],
+      "functions": [],
+      "impactScore": 65,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
       "id": "20a528aceeca",
-      "rawIngestionId": "15ac18ad-663e-408b-8495-ffa90769949c",
+      "rawIngestionId": "c312140c-084b-451f-b8f7-c0ad5285a17b",
       "signalType": "news",
       "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
       "sourceName": "OpenAI",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "publishedAt": "2026-12-15T18:00:00.000Z",
@@ -135,31 +207,11 @@
       "status": "draft"
     },
     {
-      "id": "9fd76d877d91",
-      "rawIngestionId": "5951e8e7-f962-479b-b502-7d4527a68065",
-      "signalType": "news",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "sourceName": "OpenAI",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "vendors": [],
-      "technologies": [],
-      "industries": [],
-      "functions": [],
-      "impactScore": 65,
-      "noveltyScore": 60,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
       "id": "2168efe03b13",
-      "rawIngestionId": "0a4e2020-d14f-464f-a70a-8f43826c192b",
+      "rawIngestionId": "de7135bb-2f54-47db-a18f-3f6aaf7d2f7f",
       "signalType": "news",
       "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
       "sourceName": "OpenAI",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "publishedAt": "2026-12-15T06:00:00.000Z",
@@ -179,57 +231,8 @@
       "status": "draft"
     },
     {
-      "id": "38a87a52717a",
-      "rawIngestionId": "88b22d6b-e856-4455-ae17-b576cbbf7c6e",
-      "signalType": "use_case_signal",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "sourceName": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "vendors": [],
-      "technologies": [],
-      "industries": [
-        "Software"
-      ],
-      "functions": [
-        "risk",
-        "engineering"
-      ],
-      "impactScore": 65,
-      "noveltyScore": 60,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "3d4e263f9701",
-      "rawIngestionId": "96e7d231-2e28-446d-a471-84aa519cc8fb",
-      "signalType": "news",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "sourceName": "OpenAI",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "vendors": [
-        "OpenAI"
-      ],
-      "technologies": [
-        "OpenAI"
-      ],
-      "industries": [],
-      "functions": [],
-      "impactScore": 65,
-      "noveltyScore": 60,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
       "id": "76d0628349bd",
-      "rawIngestionId": "84fc0ba3-5f29-491f-8c58-a082080c4f3f",
+      "rawIngestionId": "147a170a-7534-4069-bf19-ed6f950e7690",
       "signalType": "news",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\">Gemini Titanium is our frontier cybersecurity model with state-of-the-art performanc",
@@ -256,7 +259,7 @@
     },
     {
       "id": "9f5277cdae30",
-      "rawIngestionId": "e4f689a6-dc2d-45cb-8554-c89eb275470b",
+      "rawIngestionId": "06b2e60b-cf14-424b-9f96-33056ac332e1",
       "signalType": "use_case_signal",
       "title": "A more helpful creative agent in Google Flow",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into",
@@ -280,7 +283,7 @@
     },
     {
       "id": "d192a83be50a",
-      "rawIngestionId": "c87eb3c6-77d3-44ba-8e33-60aa4948a47d",
+      "rawIngestionId": "aad36e79-bf58-42db-99b5-653a4469df22",
       "signalType": "news",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp\">See how Gemini 4 and Google Antigravity are accelerating discovery across quantum ph",
@@ -309,7 +312,7 @@
     },
     {
       "id": "8af21ea718c9",
-      "rawIngestionId": "3c8976e2-7d9d-4b76-b373-f055f3bf3e13",
+      "rawIngestionId": "f3471399-e8d3-4dca-9318-e7db9e5caed0",
       "signalType": "news",
       "title": "How scientists really use AI, according to new data",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp\">New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time",
@@ -337,7 +340,7 @@
     },
     {
       "id": "0e87e7aeba2c",
-      "rawIngestionId": "d87c2d60-f645-4840-8d0f-552db3c4a58d",
+      "rawIngestionId": "5e13441d-5c25-4fa7-bd0b-176c9ecb1c2d",
       "signalType": "news",
       "title": "3 things we learned from 60 million AI interactions",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\">AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
@@ -361,7 +364,7 @@
     },
     {
       "id": "1d51e813ea8e",
-      "rawIngestionId": "459b4087-b905-4abf-8ee7-a0829712055b",
+      "rawIngestionId": "7b1d167f-f312-4e8f-b2bd-eacb75bf8ca4",
       "signalType": "news",
       "title": "New updates to SynthID Detector",
       "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the V",
@@ -385,13 +388,13 @@
     },
     {
       "id": "23976973b79e",
-      "rawIngestionId": "5b529f65-a2c0-4639-ad46-3f71ee5a1f76",
+      "rawIngestionId": "513f46d4-ecbd-436d-b6a8-85345b276d91",
       "signalType": "news",
       "title": "SIMAAn agent that plays, reasons, and learns with you",
       "summary": "SIMAAn agent that plays, reasons, and learns with you from Google DeepMind",
       "sourceName": "Google DeepMind",
       "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/",
-      "publishedAt": "2026-12-16T16:55:38.103Z",
+      "publishedAt": "2026-12-17T12:42:41.623Z",
       "vendors": [
         "Google",
         "Google DeepMind",
@@ -409,13 +412,13 @@
     },
     {
       "id": "7d5e8ef9f5e7",
-      "rawIngestionId": "0aad0e5f-6f1f-49f7-9fe7-9808c5f4b482",
+      "rawIngestionId": "feca9fa9-81b5-4680-b416-9369e50412aa",
       "signalType": "news",
       "title": "AlphaEarthMap our planet in unprecedented detail",
       "summary": "AlphaEarthMap our planet in unprecedented detail from Google DeepMind",
       "sourceName": "Google DeepMind",
       "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/",
-      "publishedAt": "2026-12-16T16:55:38.103Z",
+      "publishedAt": "2026-12-17T12:42:41.623Z",
       "vendors": [
         "Google",
         "Google DeepMind",
@@ -433,13 +436,13 @@
     },
     {
       "id": "f29c6d1a3de0",
-      "rawIngestionId": "54b29506-b3ce-44ba-bbf0-6c74dfca9287",
+      "rawIngestionId": "ab0e38ac-656e-4c5a-a171-716432f17520",
       "signalType": "news",
       "title": "AlphaEvolveDesign advanced algorithms for math and applications in computing",
       "summary": "AlphaEvolveDesign advanced algorithms for math and applications in computing from Google DeepMind",
       "sourceName": "Google DeepMind",
       "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
-      "publishedAt": "2026-12-16T16:55:38.103Z",
+      "publishedAt": "2026-12-17T12:42:41.624Z",
       "vendors": [
         "Google",
         "Google DeepMind",
@@ -457,13 +460,13 @@
     },
     {
       "id": "302d7593e9c9",
-      "rawIngestionId": "5ab1a4c7-15de-476b-83ae-276e5288d7a2",
+      "rawIngestionId": "f2428128-a744-473e-9934-a6d178c9c3ed",
       "signalType": "news",
       "title": "NewsDiscover our latest AI breakthroughs, projects, and updates",
       "summary": "NewsDiscover our latest AI breakthroughs, projects, and updates from Google DeepMind",
       "sourceName": "Google DeepMind",
       "url": "https://deepmind.google/blog/",
-      "publishedAt": "2026-12-16T16:55:38.103Z",
+      "publishedAt": "2026-12-17T12:42:41.624Z",
       "vendors": [
         "Google",
         "Google DeepMind",
@@ -481,7 +484,7 @@
     },
     {
       "id": "41e00d08f7f1",
-      "rawIngestionId": "ad848e64-06c4-4a85-a0bb-e8fd3befde3e",
+      "rawIngestionId": "3c84eb57-542e-4139-8c54-044b5954b4ec",
       "signalType": "news",
       "title": "Hugging Face Memo Series",
       "summary": "Hugging Face Memo Series",
@@ -503,7 +506,7 @@
     },
     {
       "id": "8a9aa6a05128",
-      "rawIngestionId": "82582e97-699f-4c0a-b90c-ebd9da01b7a3",
+      "rawIngestionId": "2bb6c17c-cbd5-4cd7-9458-31b2d76a7068",
       "signalType": "news",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -523,7 +526,7 @@
     },
     {
       "id": "e996439db7b0",
-      "rawIngestionId": "55ee0372-5361-42a8-aa60-a3a41af46825",
+      "rawIngestionId": "341a8d07-3d9e-463d-abd4-6efc24b096a2",
       "signalType": "news",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -547,7 +550,7 @@
     },
     {
       "id": "0468cc1a93a2",
-      "rawIngestionId": "86bfdd97-a9dd-4117-bba8-75f590917bc7",
+      "rawIngestionId": "a4978c17-49f7-4d25-a0cd-048853053548",
       "signalType": "news",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -567,7 +570,7 @@
     },
     {
       "id": "d621192c46ed",
-      "rawIngestionId": "b5161f99-6722-49be-8b0b-7ece4833b805",
+      "rawIngestionId": "5c770813-426f-406d-af29-652fdda35186",
       "signalType": "news",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -587,7 +590,7 @@
     },
     {
       "id": "8c6d05ec13ec",
-      "rawIngestionId": "976ef472-1c0a-4281-b720-2f5d3e05b824",
+      "rawIngestionId": "37745f7d-b53a-45ca-b386-c1c356db049c",
       "signalType": "news",
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "summary": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -606,29 +609,56 @@
       "status": "draft"
     },
     {
-      "id": "34aec367c4a4",
-      "rawIngestionId": "47f6fe10-c655-4900-b25a-1685e5b4e7be",
-      "signalType": "tool_update",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with sim",
+      "id": "5320827e1470",
+      "rawIngestionId": "b6389748-24ae-44d1-b55b-705344579a71",
+      "signalType": "release",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrai",
       "sourceName": "arXiv AI Research",
-      "url": "https://arxiv.org/abs/2612.25148v1",
-      "publishedAt": "2026-12-15T18:59:39.000Z",
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "publishedAt": "2026-12-16T18:59:56.000Z",
       "vendors": [],
       "technologies": [
-        "multimodal",
-        "inference"
+        "multimodal"
       ],
       "industries": [
         "Research",
         "Software",
-        "Manufacturing"
+        "Education"
       ],
       "functions": [
+        "engineering"
+      ],
+      "impactScore": 71,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "77d09f9c7bca",
+      "rawIngestionId": "a90503cc-c6d7-41d5-a521-fd353abc4fd9",
+      "signalType": "news",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fi",
+      "sourceName": "arXiv AI Research",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "publishedAt": "2026-12-16T18:59:34.000Z",
+      "vendors": [],
+      "technologies": [
+        "benchmarks"
+      ],
+      "industries": [
+        "Research",
+        "Software"
+      ],
+      "functions": [
+        "strategy",
         "engineering",
         "risk"
       ],
-      "impactScore": 79,
+      "impactScore": 76,
       "noveltyScore": 74,
       "confidenceScore": 86,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
@@ -636,110 +666,29 @@
       "status": "draft"
     },
     {
-      "id": "68ed1beb873c",
-      "rawIngestionId": "0fb46afc-a4a0-490f-90b3-d64d6671d62a",
-      "signalType": "tool_update",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and access",
-      "sourceName": "arXiv AI Research",
-      "url": "https://arxiv.org/abs/2612.25144v1",
-      "publishedAt": "2026-12-15T18:59:02.000Z",
-      "vendors": [],
-      "technologies": [],
-      "industries": [
-        "Software"
-      ],
-      "functions": [
-        "engineering"
-      ],
-      "impactScore": 73,
-      "noveltyScore": 60,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "d9d99b9c0387",
-      "rawIngestionId": "1b2e07ee-af21-41a2-89aa-35a9b8955153",
+      "id": "ccf34b2e3c04",
+      "rawIngestionId": "385dabd3-9e59-498d-96b1-598ffbfafc22",
       "signalType": "news",
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis sho",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instructi",
       "sourceName": "arXiv AI Research",
-      "url": "https://arxiv.org/abs/2612.25141v1",
-      "publishedAt": "2026-12-15T18:58:43.000Z",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "publishedAt": "2026-12-16T18:59:31.000Z",
       "vendors": [],
       "technologies": [
-        "multimodal",
-        "RAG"
-      ],
-      "industries": [
-        "Research",
-        "Software"
-      ],
-      "functions": [
-        "engineering",
-        "risk"
-      ],
-      "impactScore": 65,
-      "noveltyScore": 60,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "85245d8053f8",
-      "rawIngestionId": "6ce2a9d5-bc53-4501-b12e-574d231c68f5",
-      "signalType": "use_case_signal",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each tar",
-      "sourceName": "arXiv AI Research",
-      "url": "https://arxiv.org/abs/2612.25139v1",
-      "publishedAt": "2026-12-15T18:58:23.000Z",
-      "vendors": [],
-      "technologies": [
-        "Transformers",
+        "retrieval",
         "inference"
       ],
       "industries": [
-        "Support",
-        "Research"
+        "Research",
+        "Software"
       ],
       "functions": [
         "engineering",
-        "customer_experience"
+        "operations",
+        "strategy"
       ],
-      "impactScore": 65,
-      "noveltyScore": 68,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "6c6556fe11c0",
-      "rawIngestionId": "126eb2df-288f-4ce3-acde-0111c4559245",
-      "signalType": "news",
-      "title": "The Case for Machine Cognition",
-      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans mac",
-      "sourceName": "arXiv AI Research",
-      "url": "https://arxiv.org/abs/2612.25135v1",
-      "publishedAt": "2026-12-15T18:57:25.000Z",
-      "vendors": [
-        "Notion"
-      ],
-      "technologies": [],
-      "industries": [
-        "Research",
-        "Software",
-        "Education"
-      ],
-      "functions": [
-        "strategy",
-        "engineering"
-      ],
-      "impactScore": 70,
+      "impactScore": 84,
       "noveltyScore": 66,
       "confidenceScore": 86,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
@@ -747,27 +696,174 @@
       "status": "draft"
     },
     {
-      "id": "b7b669fb6419",
-      "rawIngestionId": "922c5893-af6f-48eb-8b01-63cbe9962fb0",
-      "signalType": "release",
-      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-      "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler t",
+      "id": "e52e9998859f",
+      "rawIngestionId": "698819a9-b60f-4ca1-9b14-72a20f8b6ad5",
+      "signalType": "use_case_signal",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixtu",
       "sourceName": "arXiv AI Research",
-      "url": "https://arxiv.org/abs/2612.25133v1",
-      "publishedAt": "2026-12-15T18:56:58.000Z",
+      "url": "https://arxiv.org/abs/2612.27220v1",
+      "publishedAt": "2026-12-16T18:59:00.000Z",
       "vendors": [],
+      "technologies": [],
+      "industries": [],
+      "functions": [
+        "product"
+      ],
+      "impactScore": 75,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "243362369479",
+      "rawIngestionId": "d0f0b518-23e2-4e01-a141-139022f9afd8",
+      "signalType": "news",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from",
+      "sourceName": "arXiv AI Research",
+      "url": "https://arxiv.org/abs/2612.27215v1",
+      "publishedAt": "2026-12-16T18:58:10.000Z",
+      "vendors": [
+        "NVIDIA"
+      ],
       "technologies": [],
       "industries": [
         "Research",
-        "Software",
-        "Education"
+        "Software"
       ],
       "functions": [
-        "strategy",
-        "engineering"
+        "engineering",
+        "product",
+        "risk"
       ],
       "impactScore": 76,
-      "noveltyScore": 68,
+      "noveltyScore": 72,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "a5ac5420915c",
+      "rawIngestionId": "af0c5bb1-a9d9-4e9a-a53e-e9af2df086d4",
+      "signalType": "release",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic conseq",
+      "sourceName": "arXiv AI Research",
+      "url": "https://arxiv.org/abs/2612.27214v1",
+      "publishedAt": "2026-12-16T18:58:06.000Z",
+      "vendors": [],
+      "technologies": [
+        "agents"
+      ],
+      "industries": [
+        "Research",
+        "Software"
+      ],
+      "functions": [
+        "risk",
+        "engineering",
+        "customer_experience"
+      ],
+      "impactScore": 84,
+      "noveltyScore": 80,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "d067a4b9bdc3",
+      "rawIngestionId": "8be22bf2-c027-46cc-a412-a6edbc2322ae",
+      "signalType": "release",
+      "title": "anthropics/claude-code v2.1.351 released",
+      "summary": "## What's changed - Bug fixes and reliability improvements",
+      "sourceName": "GitHub Releases",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "publishedAt": "2026-12-16T23:15:14Z",
+      "vendors": [
+        "Anthropic"
+      ],
+      "technologies": [
+        "Claude"
+      ],
+      "industries": [
+        "Software"
+      ],
+      "functions": [
+        "engineering"
+      ],
+      "impactScore": 71,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "ad8d22fc2779",
+      "rawIngestionId": "96795fed-9854-438a-b7f3-911818cef277",
+      "signalType": "release",
+      "title": "anthropics/claude-code v2.1.350 released",
+      "summary": "## What's changed - Bug fixes and reliability improvements",
+      "sourceName": "GitHub Releases",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "publishedAt": "2026-12-16T19:45:09Z",
+      "vendors": [
+        "Anthropic"
+      ],
+      "technologies": [
+        "Claude"
+      ],
+      "industries": [
+        "Software"
+      ],
+      "functions": [
+        "engineering"
+      ],
+      "impactScore": 71,
+      "noveltyScore": 60,
+      "confidenceScore": 86,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "74d14e9c821b",
+      "rawIngestionId": "edcf6c33-e745-4d38-8084-3f995730ce85",
+      "signalType": "release",
+      "title": "anthropics/claude-code v2.1.349 released",
+      "summary": "## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues - Adde",
+      "sourceName": "GitHub Releases",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "publishedAt": "2026-12-16T18:15:07Z",
+      "vendors": [
+        "Anthropic",
+        "Google",
+        "GitHub"
+      ],
+      "technologies": [
+        "Claude Code",
+        "Claude",
+        "VS Code",
+        "agents",
+        "MCP"
+      ],
+      "industries": [
+        "Enterprise",
+        "Software",
+        "Support"
+      ],
+      "functions": [
+        "engineering",
+        "operations",
+        "risk"
+      ],
+      "impactScore": 89,
+      "noveltyScore": 74,
       "confidenceScore": 86,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
       "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
@@ -775,7 +871,7 @@
     },
     {
       "id": "e9ed0cba9640",
-      "rawIngestionId": "3a30ceeb-c826-44f0-a698-682f1cabaf26",
+      "rawIngestionId": "3a0c12ef-dd4a-4bb3-b0ba-af7e48d10ffa",
       "signalType": "release",
       "title": "anthropics/claude-code v2.1.348 released",
       "summary": "## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to select text and open links in fullscreen mo",
@@ -812,116 +908,31 @@
       "status": "draft"
     },
     {
-      "id": "e0f1805cbb78",
-      "rawIngestionId": "2ae56ed0-59ff-43bf-9492-2a179d1ca8bb",
+      "id": "0ce9e8c63b8e",
+      "rawIngestionId": "3a07805b-4064-4383-ad63-b2bd43ebfbeb",
       "signalType": "release",
-      "title": "anthropics/claude-code v2.1.347 released",
-      "summary": "## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that auto mode blocked, sh",
+      "title": "openai/openai-python v3.72.0 released",
+      "summary": "## [3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16) ### Features * **api:** expose agent session outcome status ([#4426](https://github.com/openai/openai-python/issues/4426)) ([43e",
       "sourceName": "GitHub Releases",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "publishedAt": "2026-12-14T19:55:28Z",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "publishedAt": "2026-12-16T22:29:46Z",
       "vendors": [
-        "Anthropic",
-        "Google",
+        "OpenAI",
         "GitHub"
       ],
       "technologies": [
-        "Claude Code",
-        "Claude",
-        "inference",
-        "VS Code",
-        "agents",
-        "MCP"
+        "OpenAI"
       ],
       "industries": [
-        "Enterprise",
         "Support",
         "Software"
       ],
       "functions": [
-        "engineering",
-        "risk",
-        "operations"
-      ],
-      "impactScore": 89,
-      "noveltyScore": 74,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "07a756374890",
-      "rawIngestionId": "81869635-0512-49de-bdbe-76e8d3a83af7",
-      "signalType": "release",
-      "title": "anthropics/claude-code v2.1.346 released",
-      "summary": "## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to `claude plugin uninstall` and `/plugin` whe",
-      "sourceName": "GitHub Releases",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "publishedAt": "2026-12-11T19:54:56Z",
-      "vendors": [
-        "Anthropic",
-        "Meta"
-      ],
-      "technologies": [
-        "Claude Code",
-        "Claude",
-        "RAG",
-        "VS Code",
-        "agents",
-        "MCP"
-      ],
-      "industries": [
-        "Support",
-        "Software",
-        "Research"
-      ],
-      "functions": [
-        "engineering",
-        "operations",
-        "risk"
+        "product",
+        "customer_experience"
       ],
       "impactScore": 79,
-      "noveltyScore": 74,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "8b8028708f7c",
-      "rawIngestionId": "be9ee7ac-2dda-4256-86f5-4c469681ec4a",
-      "signalType": "release",
-      "title": "anthropics/claude-code v2.1.345 released",
-      "summary": "## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to select text in fullscreen mode without dragg",
-      "sourceName": "GitHub Releases",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "publishedAt": "2026-12-10T22:04:55Z",
-      "vendors": [
-        "Anthropic",
-        "Microsoft",
-        "GitHub"
-      ],
-      "technologies": [
-        "Claude Code",
-        "Claude",
-        "RAG",
-        "VS Code",
-        "agents",
-        "MCP"
-      ],
-      "industries": [
-        "Enterprise",
-        "Software",
-        "Support"
-      ],
-      "functions": [
-        "operations",
-        "risk",
-        "engineering"
-      ],
-      "impactScore": 89,
-      "noveltyScore": 74,
+      "noveltyScore": 60,
       "confidenceScore": 86,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
       "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
@@ -929,7 +940,7 @@
     },
     {
       "id": "c1c59b575df8",
-      "rawIngestionId": "e3e1a0d2-b2b1-4ef8-bbed-ac23760b663f",
+      "rawIngestionId": "d1e4c9ee-e5a1-44df-8a83-f8e2c23903cc",
       "signalType": "release",
       "title": "openai/openai-python v3.71.0 released",
       "summary": "## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16) ### Features * **api:** manage organization webhook endpoints ([#4431](https://github.com/openai/openai-python/issues/4431)) ([4",
@@ -958,7 +969,7 @@
     },
     {
       "id": "2c9f3556d8f6",
-      "rawIngestionId": "b096d7e2-9f87-433a-8377-e243d478601f",
+      "rawIngestionId": "69beb8d7-e3c1-4aca-8191-7be3217d5c32",
       "signalType": "release",
       "title": "openai/openai-python v3.70.0 released",
       "summary": "## [3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16) ### Features * **api:** add agent session budget warning event ([#4427](https://github.com/openai/openai-python/issues/4427)) ([",
@@ -991,7 +1002,7 @@
     },
     {
       "id": "b356aefda478",
-      "rawIngestionId": "e96859f8-d146-47f1-9cac-8d0481b687a3",
+      "rawIngestionId": "1b46c587-e296-4b98-917f-77a8d4115d89",
       "signalType": "release",
       "title": "openai/openai-python v3.69.1 released",
       "summary": "## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14) ### Bug Fixes * **api:** document two deprecated Responses model aliases ([#4413](https://github.com/openai/openai-python/issues",
@@ -1017,37 +1028,8 @@
       "status": "draft"
     },
     {
-      "id": "c2731d267b81",
-      "rawIngestionId": "9ff8d486-1851-43a3-9f5f-986760a68cdb",
-      "signalType": "release",
-      "title": "openai/openai-python v3.69.0 released",
-      "summary": "## [3.69.0](https://github.com/openai/openai-python/compare/v3.68.0...v3.69.0) (2026-12-12) ### Features * expose retry waits and call summaries in Python ([#4404](https://github.com/openai/openai-python/issues/4404)) ([",
-      "sourceName": "GitHub Releases",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
-      "publishedAt": "2026-12-14T15:30:50Z",
-      "vendors": [
-        "OpenAI",
-        "GitHub"
-      ],
-      "technologies": [
-        "OpenAI"
-      ],
-      "industries": [
-        "Software"
-      ],
-      "functions": [
-        "product"
-      ],
-      "impactScore": 71,
-      "noveltyScore": 60,
-      "confidenceScore": 86,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
       "id": "b32295f8d9bd",
-      "rawIngestionId": "e83529aa-7fd1-46a7-b950-e448c537db17",
+      "rawIngestionId": "2fb8e3bb-d65b-4430-b3c8-56d86a8e849b",
       "signalType": "release",
       "title": "huggingface/transformers v5.27.1 released",
       "summary": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Mov",
@@ -1069,7 +1051,7 @@
     },
     {
       "id": "6f6b30ebfd3d",
-      "rawIngestionId": "ea65b2c3-9553-4c7e-880f-828159012055",
+      "rawIngestionId": "6c5056de-0f3f-4ee6-9d46-117207c1b6b1",
       "signalType": "release",
       "title": "huggingface/transformers v5.27.0 released",
       "summary": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 <img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4002be53-6291-49cf-b76a-702ee4769ee4\" /> Cohere ASR v2 is a Conformer",
@@ -1101,7 +1083,7 @@
     },
     {
       "id": "a1a94eeeab22",
-      "rawIngestionId": "266427e4-a601-4759-bfc1-8ffcdd5328e4",
+      "rawIngestionId": "5ceebece-ad01-4c26-833e-ba587a3ea7c8",
       "signalType": "release",
       "title": "huggingface/transformers v5.26.0 released",
       "summary": "## New Model additions ### Qwen4 <img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" /> Qwen4 is a model that combines Gated DeltaNet and Qwen",
@@ -1138,7 +1120,7 @@
     },
     {
       "id": "09328c1c5527",
-      "rawIngestionId": "422eae0f-3edf-4414-8359-e5baa20b346f",
+      "rawIngestionId": "742c8fcf-6d2b-484c-a128-32993f7be8c4",
       "signalType": "release",
       "title": "huggingface/transformers v5.25.1 released",
       "summary": "# Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo ",
@@ -1166,7 +1148,7 @@
     },
     {
       "id": "7479bda076cc",
-      "rawIngestionId": "0332e1a0-da91-46d1-ace1-efd9b0ec5591",
+      "rawIngestionId": "4b3f1552-4aba-43b5-9f49-90fa6576beb8",
       "signalType": "release",
       "title": "langchain-ai/langchain langchain==1.7.0 released",
       "summary": "Changes since langchain==1.6.0 release(langchain): 1.7.0 (#42480) perf(langchain): skip scrubbing omitted middleware inputs (#42462) feat(langchain): deprecate the agent's v3 event streaming hooks (#42405) fix(langchain)",
@@ -1186,7 +1168,7 @@
     },
     {
       "id": "6a65cb8facb9",
-      "rawIngestionId": "06fbe2f6-3b5e-4381-a5a2-0e1d849a751e",
+      "rawIngestionId": "2a4dd90f-6582-4e52-8d1e-8a375aabf026",
       "signalType": "release",
       "title": "langchain-ai/langchain langchain-openai==1.8.10 released",
       "summary": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 (#42470) feat(openai): add `OpenAIPromptCachingMiddleware` (#42415) chore(model-profiles): refresh model profile data (#42440)",
@@ -1210,7 +1192,7 @@
     },
     {
       "id": "7ce521417283",
-      "rawIngestionId": "b132b717-3af0-4649-807a-22c84a3ab670",
+      "rawIngestionId": "1ccd0157-d621-4e2e-87cb-23582f846639",
       "signalType": "release",
       "title": "langchain-ai/langchain langchain-core==1.9.5 released",
       "summary": "Changes since langchain-core==1.9.4 release(core): 1.9.5 (#42478) revert(core): undo the v3 `stream_events` deprecation on chat models (#42475) feat(core): deprecate v3 `stream_events` on chat models (#42404) fix(core): ",
@@ -1230,7 +1212,7 @@
     },
     {
       "id": "695bd94639f1",
-      "rawIngestionId": "6f62d6c7-0934-4406-8da2-55c52ab04e72",
+      "rawIngestionId": "acc7930e-b11a-4ee9-9276-423e15d5279d",
       "signalType": "release",
       "title": "langchain-ai/langchain langchain-openai==1.8.9 released",
       "summary": "Changes since langchain-openai==1.8.8 test(openai): pin `test_tool_use` to Chat Completions (#42427) test(openai): replace retired gpt-5-nano integration model (#42426) release(openai): 1.8.9 (#42424) chore(core): bump L",
@@ -1258,7 +1240,7 @@
     },
     {
       "id": "7851ebfb49b3",
-      "rawIngestionId": "8341e81a-9ef2-4718-93fd-1492cd32644e",
+      "rawIngestionId": "7448fdc3-efd3-44f0-8ca4-1a8c2595b91e",
       "signalType": "release",
       "title": "microsoft/autogen python-v0.7.5 released",
       "summary": "## What's Changed * Fix docs dotnet core typo by @lach-g in https://github.com/microsoft/autogen/pull/6950 * Fix loading streaming Bedrock response with tool usage with empty argument by @pawel-dabro in https://github.co",
@@ -1296,7 +1278,7 @@
     },
     {
       "id": "fd9800aa5346",
-      "rawIngestionId": "8f65aa72-d541-4509-b91d-f6fecb1e5061",
+      "rawIngestionId": "bc885d9d-e0cf-4281-b0cf-707e138046a2",
       "signalType": "release",
       "title": "microsoft/autogen python-v0.7.4 released",
       "summary": "## What's Changed * Update docs for 0.7.3 by @ekzhu in https://github.com/microsoft/autogen/pull/6948 * Update readme with agent-as-tool by @ekzhu in https://github.com/microsoft/autogen/pull/6949 * Fix Redis Deserializa",
@@ -1324,7 +1306,7 @@
     },
     {
       "id": "c7fff353b323",
-      "rawIngestionId": "c2eaf82a-39b1-47ff-9c52-279cb1d6ecba",
+      "rawIngestionId": "099798e6-bf88-44bc-8743-5dcda0cba6e4",
       "signalType": "release",
       "title": "microsoft/autogen python-v0.7.3 released",
       "summary": "## What's Changed * Update website for 0.7.2 by @ekzhu in https://github.com/microsoft/autogen/pull/6902 * Typo in docs for 'NoOpTracerProvider' by @nicsuzor in https://github.com/microsoft/autogen/pull/6915 * Fix MCP ex",
@@ -1356,7 +1338,7 @@
     },
     {
       "id": "0da7a8b49e6d",
-      "rawIngestionId": "7bad147c-27c8-45ca-99c0-67bee48e87d2",
+      "rawIngestionId": "9c2750b6-d41f-4528-9b67-33eb1b0fc6be",
       "signalType": "release",
       "title": "microsoft/autogen python-v0.7.2 released",
       "summary": "## What's Changed * Update website 0.7.1 by @ekzhu in https://github.com/microsoft/autogen/pull/6869 * Update OpenAIAssistantAgent doc by @ekzhu in https://github.com/microsoft/autogen/pull/6870 * Update 0.7.1 website re",
@@ -1390,26 +1372,29 @@
       "status": "draft"
     },
     {
-      "id": "1aa74567aac3",
-      "rawIngestionId": "50c8170d-aeec-4ae3-92ed-9f9f3692518f",
+      "id": "d0bb5bba6e1c",
+      "rawIngestionId": "d42c445b-81cc-41a4-a152-49ff9c2b3534",
       "signalType": "release",
-      "title": "ollama/ollama v0.40.23-rc2 released",
-      "summary": "## What's Changed * docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368 * mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by",
+      "title": "ollama/ollama v0.40.23 released",
+      "summary": "## Nemotron 3.5 Decision 8B NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choic",
       "sourceName": "GitHub Releases",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
       "publishedAt": "2026-12-14T20:48:44Z",
       "vendors": [
-        "Meta",
-        "GitHub"
+        "GitHub",
+        "NVIDIA"
       ],
       "technologies": [
-        "Llama"
+        "Llama",
+        "multimodal"
       ],
       "industries": [
+        "Software",
         "Support",
-        "Software"
+        "Research"
       ],
       "functions": [
+        "engineering",
         "customer_experience"
       ],
       "impactScore": 71,
@@ -1421,7 +1406,7 @@
     },
     {
       "id": "549656e6828b",
-      "rawIngestionId": "b4300f7e-3cf6-4603-a3ec-b09c63d9b6d8",
+      "rawIngestionId": "99173e6f-d33e-4548-8bd1-7669c4b38c4d",
       "signalType": "release",
       "title": "ollama/ollama v0.40.22 released",
       "summary": "## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarte",
@@ -1455,7 +1440,7 @@
     },
     {
       "id": "ee1eb1251307",
-      "rawIngestionId": "028547d3-f31f-46fa-8c90-ca47790bd8bc",
+      "rawIngestionId": "5d032456-01fb-4290-95b6-1b3b0faf0d55",
       "signalType": "release",
       "title": "ollama/ollama v0.40.21 released",
       "summary": "## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. <img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" /> ## What's Changed * buil",
@@ -1481,7 +1466,7 @@
     },
     {
       "id": "1d37ad4c6083",
-      "rawIngestionId": "10236282-5e99-40dd-a2b1-464525854d53",
+      "rawIngestionId": "114d7f5e-f9e8-40bb-8858-7f2249d39b65",
       "signalType": "release",
       "title": "ollama/ollama v0.40.20 released",
       "summary": "## Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ```sh ollama run medgemma2 ``` ## Molmo 3 Molmo 3 is Ai2's open vision-language model family, availabl",
@@ -1516,7 +1501,7 @@
     },
     {
       "id": "1ee1c7905171",
-      "rawIngestionId": "9cc0c923-2871-4c38-9b07-3105e3286284",
+      "rawIngestionId": "d14e5b2e-3d88-442a-9047-20255fafd472",
       "signalType": "release",
       "title": "microsoft/vscode 1.151.0 released",
       "summary": "https://code.visualstudio.com/updates/v1_151",
@@ -1542,7 +1527,7 @@
     },
     {
       "id": "08a529371fac",
-      "rawIngestionId": "83b95c49-f223-489d-8b28-e3ffee46ee70",
+      "rawIngestionId": "0827b6d8-0247-4107-aed9-a375c9608929",
       "signalType": "release",
       "title": "microsoft/vscode 1.150.0 released",
       "summary": "https://code.visualstudio.com/updates/v1_150",
@@ -1568,7 +1553,7 @@
     },
     {
       "id": "0397c267da19",
-      "rawIngestionId": "537dcbd6-4f7d-4285-8445-c2acc0693d63",
+      "rawIngestionId": "50a70f3f-15c4-4373-8771-da6209aab899",
       "signalType": "release",
       "title": "microsoft/vscode 1.149.1 released",
       "summary": "https://code.visualstudio.com/updates/v1_149",
@@ -1594,7 +1579,7 @@
     },
     {
       "id": "3cf86356cb59",
-      "rawIngestionId": "e66360ef-7773-45ac-bee5-0cfc7ba25668",
+      "rawIngestionId": "d6d53c7e-e35c-49ae-9cf4-3f95accefd7c",
       "signalType": "release",
       "title": "microsoft/vscode 1.149.0 released",
       "summary": "https://code.visualstudio.com/updates/v1_149",
@@ -1620,7 +1605,7 @@
     },
     {
       "id": "4b2c4b986197",
-      "rawIngestionId": "ea6de032-c4b9-441b-87b7-14df41e5591f",
+      "rawIngestionId": "cd879d78-4ad8-45d9-9180-a2d24bca7c49",
       "signalType": "news",
       "title": "Visual Studio Code 1.152 (Insiders)",
       "summary": "<p>Learn what's new in Visual Studio Code 1.152 (Insiders)</p> <p><a href=\"https://code.visualstudio.com/updates/v1_152\">Read the full article</a></p>",
@@ -1644,7 +1629,7 @@
     },
     {
       "id": "81ae556567f2",
-      "rawIngestionId": "927ec98f-1d8d-4d87-9eb5-1264b915b994",
+      "rawIngestionId": "e505d96d-5bfa-43a7-a08b-9f959b7c0769",
       "signalType": "news",
       "title": "Visual Studio Code 1.151",
       "summary": "<p>Learn what's new in Visual Studio Code 1.151</p> <p><a href=\"https://code.visualstudio.com/updates/v1_151\">Read the full article</a></p>",
@@ -1668,7 +1653,7 @@
     },
     {
       "id": "54b151f90ae7",
-      "rawIngestionId": "95efde36-2182-4634-aaf7-d601fa80f812",
+      "rawIngestionId": "9ed20a31-4ad8-4807-876e-cf80ed9903b2",
       "signalType": "tool_update",
       "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
       "summary": "<p>How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one.</p> <p><a href=\"https://code.visualstudio.com/blogs/2026/12/10/vscode-s",
@@ -1694,7 +1679,7 @@
     },
     {
       "id": "1ff6d6128a6d",
-      "rawIngestionId": "903f0537-4574-433f-9967-2ad9b9f86c82",
+      "rawIngestionId": "01dc3510-cd72-4e88-bda4-7eee3c0c9817",
       "signalType": "news",
       "title": "Visual Studio Code 1.150",
       "summary": "<p>Learn what's new in Visual Studio Code 1.150</p> <p><a href=\"https://code.visualstudio.com/updates/v1_150\">Read the full article</a></p>",
@@ -1718,7 +1703,7 @@
     },
     {
       "id": "ddd41f23019f",
-      "rawIngestionId": "dea8c4a6-e481-460f-8e07-a44a29fa5ca5",
+      "rawIngestionId": "cd2b2751-a09f-4ebe-9e4a-abc55fa4af1d",
       "signalType": "news",
       "title": "Visual Studio Code 1.149",
       "summary": "<p>Learn what's new in Visual Studio Code 1.149</p> <p><a href=\"https://code.visualstudio.com/updates/v1_149\">Read the full article</a></p>",
@@ -1742,7 +1727,7 @@
     },
     {
       "id": "cccbc6b7d1db",
-      "rawIngestionId": "6a820b1c-c4d4-4b0c-8cc0-6768d2edcebb",
+      "rawIngestionId": "9ad726c4-0a70-425e-ac06-9a22c0f2288a",
       "signalType": "tool_update",
       "title": "Technical report on the unified GitHub Copilot inline suggestions model",
       "summary": "<p>Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model.</p> <p><a href=\"https://code.visualstudio.com/blogs/2026/12/01/technical-repo",
@@ -1771,7 +1756,7 @@
     },
     {
       "id": "253d8f62e637",
-      "rawIngestionId": "b63954e9-5676-4b8b-82cc-75072fe4478a",
+      "rawIngestionId": "9aa35147-6a56-458a-911c-dd0e81be15d6",
       "signalType": "market_signal",
       "title": "Show HN: AgentState – Lightweight state manager for multi-agent AI workflows",
       "summary": "AgentState to solve a problem I kept running into: managing state for multi-agent AI systems is surprisingly hard. When you have multiple AI agents that need to coordinate, persist their state, and query each other&#x27;",
@@ -1800,7 +1785,7 @@
     },
     {
       "id": "b4144e987367",
-      "rawIngestionId": "a092aed6-9bd8-4c5f-be99-dad5f10aab76",
+      "rawIngestionId": "478625c4-627b-4549-a675-a7cf3e2ed04d",
       "signalType": "market_signal",
       "title": "Ask HN: How are you orchestrating multi-agent AI workflows in production?",
       "summary": "I&#x27;ve been building AI agent pipelines for the past year and curious how others handle it. Specifically:<p>- Do you use a framework (LangChain, CrewAI) or roll your own - How do you handle agent-to-agent data passing",
@@ -1830,7 +1815,7 @@
     },
     {
       "id": "8084cc58da60",
-      "rawIngestionId": "70922109-67ed-4512-9abf-f2c474fee431",
+      "rawIngestionId": "5107373e-8fb5-4f3a-8cbc-0e4b2a4c5743",
       "signalType": "market_signal",
       "title": "Show HN: OpenFlow – AI Agent Workflow Builder",
       "summary": "Show HN: OpenFlow – AI Agent Workflow Builder",
@@ -1854,7 +1839,7 @@
     },
     {
       "id": "60e873031ef2",
-      "rawIngestionId": "bd9cbbac-ac4a-46c5-a135-aabaafe8fc68",
+      "rawIngestionId": "073b45e2-96f4-4d6f-9c15-c990eef38192",
       "signalType": "market_signal",
       "title": "SnapState - Persistent state for AI agent workflows",
       "summary": "SnapState - Persistent state for AI agent workflows",
@@ -1878,7 +1863,7 @@
     },
     {
       "id": "7b87bf879aeb",
-      "rawIngestionId": "413f62d6-0b8d-486b-838b-b1163bd472bf",
+      "rawIngestionId": "4e6caaeb-38d7-4826-af48-7fe05c7546ba",
       "signalType": "market_signal",
       "title": "Magistral — the first reasoning model by Mistral AI",
       "summary": "Magistral — the first reasoning model by Mistral AI",
@@ -1902,7 +1887,7 @@
     },
     {
       "id": "316b55c64875",
-      "rawIngestionId": "c39690ce-f433-4ca0-8e53-11f0ee9cad7f",
+      "rawIngestionId": "6d7ec68e-a739-4e75-ba6b-cab383334094",
       "signalType": "market_signal",
       "title": "Kimi K2 Thinking, a SOTA open-source trillion-parameter reasoning model",
       "summary": "Kimi K2 Thinking, a SOTA open-source trillion-parameter reasoning model",
@@ -1926,7 +1911,7 @@
     },
     {
       "id": "f9e9d40e2a88",
-      "rawIngestionId": "63818f52-a7d3-42c8-a47e-c4c2cda31f0a",
+      "rawIngestionId": "a36550d0-2042-420f-b423-3decf5d053f9",
       "signalType": "market_signal",
       "title": "Sebastian Raschka's from-scratch video course on building reasoning models",
       "summary": "Sebastian Raschka's from-scratch video course on building reasoning models",
@@ -1951,7 +1936,7 @@
     },
     {
       "id": "1893eb91b8ec",
-      "rawIngestionId": "35db2937-9b0b-41ca-a7ca-f24b784ecd73",
+      "rawIngestionId": "6009eca4-e3ad-40eb-a759-6c981d8afa55",
       "signalType": "market_signal",
       "title": "The Illusion of Thinking: Strengths and limitations of reasoning models [pdf]",
       "summary": "The Illusion of Thinking: Strengths and limitations of reasoning models [pdf]",
@@ -1975,7 +1960,7 @@
     },
     {
       "id": "97115b09a553",
-      "rawIngestionId": "9df3bd62-9522-47e6-9c44-6c9a982dbb30",
+      "rawIngestionId": "9798090a-f46d-4aba-bb76-eb51a0ec8d4b",
       "signalType": "market_signal",
       "title": "Magma: A foundation model for multimodal AI agents",
       "summary": "Magma: A foundation model for multimodal AI agents",
@@ -2000,7 +1985,7 @@
     },
     {
       "id": "3ab555cf3023",
-      "rawIngestionId": "d11d421b-d7b8-4818-8194-80836901d7f5",
+      "rawIngestionId": "bdbd780c-eeed-4037-b290-a928567fa188",
       "signalType": "market_signal",
       "title": "SeamlessM4T, a Multimodal AI Model for Speech and Text Translation",
       "summary": "SeamlessM4T, a Multimodal AI Model for Speech and Text Translation",
@@ -2024,7 +2009,7 @@
     },
     {
       "id": "3ab24db143a7",
-      "rawIngestionId": "8e928004-81f9-4e39-b7c6-7a59b65caf97",
+      "rawIngestionId": "632f8f61-a14c-49c1-8556-691e3ae34326",
       "signalType": "market_signal",
       "title": "Show HN: ML Blocks – Deploy multimodal AI workflows without code",
       "summary": "Hey everyone,<p>ML Blocks is a node-based workflow builder to create multi-modal AI workflows without writing any code.<p>You connect blocks that call various visual models like GPT4v, Segment Anything, Dino etc. along w",
@@ -2054,7 +2039,7 @@
     },
     {
       "id": "50f2b2633a5d",
-      "rawIngestionId": "1a9bb8c7-01af-4719-b21b-ce29f7ea40d0",
+      "rawIngestionId": "f0548e70-a4b2-4f19-a922-60e3c6270385",
       "signalType": "market_signal",
       "title": "Pythia: Open-source framework for multimodal AI models",
       "summary": "Pythia: Open-source framework for multimodal AI models",
@@ -2081,7 +2066,7 @@
     },
     {
       "id": "02f853e875a4",
-      "rawIngestionId": "4f01caff-0d2f-4654-90ec-9ff34afe868f",
+      "rawIngestionId": "7a9827bf-2090-44e2-8d3e-837f59c6440b",
       "signalType": "market_signal",
       "title": "Interview with Google Cloud CEO Thomas Kurian on Google's Enterprise AI Strategy",
       "summary": "Interview with Google Cloud CEO Thomas Kurian on Google's Enterprise AI Strategy",
@@ -2107,7 +2092,7 @@
     },
     {
       "id": "abb62e50cca5",
-      "rawIngestionId": "ea9542e8-35bb-4b1c-83b2-520f59009ca9",
+      "rawIngestionId": "a02b010d-c348-4c16-a051-55f05b32a729",
       "signalType": "market_signal",
       "title": "Most enterprise AI strategy is backwards",
       "summary": "Most enterprise AI strategy is backwards",
@@ -2131,7 +2116,7 @@
     },
     {
       "id": "2a968bdf1c8d",
-      "rawIngestionId": "260db440-72ec-4b80-9070-58045529a4ac",
+      "rawIngestionId": "63799d0b-08b6-4a99-aba5-8039c1831753",
       "signalType": "market_signal",
       "title": "Getting Enterprise AI Strategy Right",
       "summary": "Getting Enterprise AI Strategy Right",
@@ -2155,7 +2140,7 @@
     },
     {
       "id": "65876fa82190",
-      "rawIngestionId": "fb1b861b-dc1d-4088-9776-938f8c305d46",
+      "rawIngestionId": "01b32872-a894-4da7-ac5f-beadb3e806d6",
       "signalType": "market_signal",
       "title": "Enterprise AI Strategy Must Start with Java, Not Python",
       "summary": "Enterprise AI Strategy Must Start with Java, Not Python",
@@ -2178,14 +2163,34 @@
       "status": "draft"
     },
     {
-      "id": "e6f18e56247b",
-      "rawIngestionId": "abe141d1-22ab-401d-b2bd-c73a6468773e",
+      "id": "f7694fca4221",
+      "rawIngestionId": "1f6e2b59-e071-47d7-a6b7-3eda683ad86a",
       "signalType": "use_case_signal",
-      "title": "Sell These 5 Most In Demand AI Automations in 2026",
-      "summary": "Sell These 5 Most In Demand AI Automations in 2026",
+      "title": "Master 80% of n8n in 36 Minutes",
+      "summary": "Master 80% of n8n in 36 Minutes",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=tgjYMym_0-c",
-      "publishedAt": "2026-12-16T16:55:38.003Z",
+      "url": "https://www.youtube.com/watch?v=e3OV3LnrS7o",
+      "publishedAt": "2026-12-17T12:42:42.149Z",
+      "vendors": [],
+      "technologies": [],
+      "industries": [],
+      "functions": [],
+      "impactScore": 65,
+      "noveltyScore": 60,
+      "confidenceScore": 74,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "db0b968e1ec4",
+      "rawIngestionId": "26f12475-70ec-484a-9c77-34c368cd757a",
+      "signalType": "use_case_signal",
+      "title": "How to Build & Sell AI Automations: Ultimate Beginner’s Guide",
+      "summary": "How to Build & Sell AI Automations: Ultimate Beginner’s Guide",
+      "sourceName": "YouTube/Bilibili",
+      "url": "https://www.youtube.com/watch?v=5TxSqvPbnWw",
+      "publishedAt": "2026-12-17T12:42:42.149Z",
       "vendors": [],
       "technologies": [],
       "industries": [],
@@ -2200,71 +2205,25 @@
       "status": "draft"
     },
     {
-      "id": "e18f386e161e",
-      "rawIngestionId": "cff17dd1-3b4d-450b-a92c-8e6a64e29b56",
+      "id": "f679d5972f08",
+      "rawIngestionId": "996dbcd4-5a80-4aa5-84ed-c943d876248b",
       "signalType": "use_case_signal",
-      "title": "4 AI Agents To Automate 99% Of Your Life",
-      "summary": "4 AI Agents To Automate 99% Of Your Life",
+      "title": "Orchestrating Complex AI Workflows with AI Agents & LLMs",
+      "summary": "Orchestrating Complex AI Workflows with AI Agents & LLMs",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=TL8V41Ea6oM",
-      "publishedAt": "2026-12-16T16:55:38.003Z",
+      "url": "https://www.youtube.com/watch?v=OFq_CvRCpA0",
+      "publishedAt": "2026-12-17T12:42:42.149Z",
       "vendors": [],
       "technologies": [
         "agents"
       ],
-      "industries": [],
-      "functions": [],
-      "impactScore": 73,
-      "noveltyScore": 60,
-      "confidenceScore": 74,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "570da735f9b4",
-      "rawIngestionId": "c57d7ef4-c7a7-44be-86ab-e2dde19dec12",
-      "signalType": "use_case_signal",
-      "title": "Build Your First AI Automation Workflow in 14 Minutes (No code)",
-      "summary": "Build Your First AI Automation Workflow in 14 Minutes (No code)",
-      "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=eMf4oxjvbHw",
-      "publishedAt": "2026-12-16T16:55:38.003Z",
-      "vendors": [],
-      "technologies": [],
       "industries": [
-        "Software",
         "Enterprise"
       ],
       "functions": [
-        "operations",
-        "engineering"
+        "operations"
       ],
       "impactScore": 73,
-      "noveltyScore": 68,
-      "confidenceScore": 74,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "9f82d06b509b",
-      "rawIngestionId": "4072b541-edd2-4fe9-8cf3-f577cb01ebd4",
-      "signalType": "use_case_signal",
-      "title": "FULL 3 HOUR COURSE: Automate Your Business With Claude AI (2026)",
-      "summary": "FULL 3 HOUR COURSE: Automate Your Business With Claude AI (2026)",
-      "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=CC-BicbKeMU",
-      "publishedAt": "2026-12-16T16:55:38.003Z",
-      "vendors": [],
-      "technologies": [
-        "Claude"
-      ],
-      "industries": [
-        "Education"
-      ],
-      "functions": [],
-      "impactScore": 65,
       "noveltyScore": 60,
       "confidenceScore": 74,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
@@ -2272,61 +2231,40 @@
       "status": "draft"
     },
     {
-      "id": "ba2183cf7ec0",
-      "rawIngestionId": "d43c162d-f9c7-4b27-bcb9-b518d4101afe",
+      "id": "548ed6a16f31",
+      "rawIngestionId": "7f104af5-2fd8-492b-8e08-526e2b90252a",
       "signalType": "use_case_signal",
-      "title": "I Wrote A Research Paper With Claude In 10 Fast And Easy Steps",
-      "summary": "I Wrote A Research Paper With Claude In 10 Fast And Easy Steps",
+      "title": "n8n Masterclass: Build AI Agents & Automate Workflows (Beginner to Pro)",
+      "summary": "n8n Masterclass: Build AI Agents & Automate Workflows (Beginner to Pro)",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=uvGzonWSVQg",
-      "publishedAt": "2026-12-16T16:55:38.667Z",
+      "url": "https://www.youtube.com/watch?v=ZHH3sr234zY",
+      "publishedAt": "2026-12-17T12:42:42.149Z",
       "vendors": [],
       "technologies": [
-        "Claude"
+        "agents"
       ],
       "industries": [
-        "Research"
+        "Enterprise"
       ],
-      "functions": [],
-      "impactScore": 70,
-      "noveltyScore": 66,
+      "functions": [
+        "operations"
+      ],
+      "impactScore": 73,
+      "noveltyScore": 60,
       "confidenceScore": 74,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
       "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
       "status": "draft"
     },
     {
-      "id": "b40f3d774c08",
-      "rawIngestionId": "cd0880bf-6580-4bd7-b4f3-323752739f3b",
+      "id": "6fd8df204f54",
+      "rawIngestionId": "3f7bb66d-acf5-4d65-81f3-d89a14974a23",
       "signalType": "use_case_signal",
-      "title": "Research Methodology,  Data Analysis Thesis & Paper Writing Free Course | (SmartPLS & AI Tools)",
-      "summary": "Research Methodology,  Data Analysis Thesis & Paper Writing Free Course | (SmartPLS & AI Tools)",
+      "title": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough)",
+      "summary": "How to Write a Full Research Paper in 24 Hours (AI-Enhanced Walkthrough)",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=ua3nFroziGc",
-      "publishedAt": "2026-12-16T16:55:38.667Z",
-      "vendors": [],
-      "technologies": [],
-      "industries": [
-        "Research",
-        "Education"
-      ],
-      "functions": [],
-      "impactScore": 70,
-      "noveltyScore": 66,
-      "confidenceScore": 74,
-      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
-      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
-      "status": "draft"
-    },
-    {
-      "id": "f656e0a15967",
-      "rawIngestionId": "163de6b9-af3d-40b4-9f0a-8cc80a89e5a5",
-      "signalType": "use_case_signal",
-      "title": "Vision Transformer paper dissection",
-      "summary": "Vision Transformer paper dissection",
-      "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=U_sdodhcBC4",
-      "publishedAt": "2026-12-16T16:55:38.667Z",
+      "url": "https://www.youtube.com/watch?v=YdpFu6Fkr58",
+      "publishedAt": "2026-12-17T12:42:42.854Z",
       "vendors": [],
       "technologies": [],
       "industries": [
@@ -2341,46 +2279,70 @@
       "status": "draft"
     },
     {
-      "id": "f958d9b5397a",
-      "rawIngestionId": "f42ce460-f54f-43df-9215-d83d8649bced",
+      "id": "44d61970eed3",
+      "rawIngestionId": "acfa7a76-b1a4-4a67-bbe5-4a4fc00ad77f",
       "signalType": "use_case_signal",
-      "title": "Stanford CS229 I Machine Learning I Building Large Language Models (LLMs)",
-      "summary": "Stanford CS229 I Machine Learning I Building Large Language Models (LLMs)",
+      "title": "3 ways to read an ML research paper | Explained by MIT PhD researcher",
+      "summary": "3 ways to read an ML research paper | Explained by MIT PhD researcher",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=9vM4p9NN0Ts",
-      "publishedAt": "2026-12-16T16:55:38.667Z",
+      "url": "https://www.youtube.com/watch?v=RjG689EwG5g",
+      "publishedAt": "2026-12-17T12:42:42.854Z",
       "vendors": [],
       "technologies": [],
       "industries": [
-        "Education"
+        "Research"
       ],
       "functions": [],
-      "impactScore": 65,
-      "noveltyScore": 60,
+      "impactScore": 70,
+      "noveltyScore": 66,
       "confidenceScore": 74,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
       "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
       "status": "draft"
     },
     {
-      "id": "9fa3a2dc68c4",
-      "rawIngestionId": "583d193d-94d9-4bbf-a456-75ae44ce36ac",
+      "id": "ee9d4ab3f3cf",
+      "rawIngestionId": "65776d9e-5b20-41f3-912f-2792f454a741",
       "signalType": "use_case_signal",
-      "title": "What Are Large Reasoning Models (LRMs)? Smarter AI Beyond LLMs",
-      "summary": "What Are Large Reasoning Models (LRMs)? Smarter AI Beyond LLMs",
+      "title": "10 Papers Every Future AI Engineer Must Read",
+      "summary": "10 Papers Every Future AI Engineer Must Read",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=enLbj0igyx4",
-      "publishedAt": "2026-12-16T16:55:39.353Z",
+      "url": "https://www.youtube.com/watch?v=v8WAV_y5iIQ",
+      "publishedAt": "2026-12-17T12:42:42.854Z",
       "vendors": [],
-      "technologies": [
-        "reasoning"
-      ],
+      "technologies": [],
       "industries": [
         "Research"
       ],
       "functions": [],
-      "impactScore": 65,
-      "noveltyScore": 60,
+      "impactScore": 70,
+      "noveltyScore": 66,
+      "confidenceScore": 74,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "6ffe6442405a",
+      "rawIngestionId": "6509f8de-dd4d-471f-bfc7-fc2a8ff4a38b",
+      "signalType": "use_case_signal",
+      "title": "Inference, Diffusion, World Models, and More | YC Paper Club",
+      "summary": "Inference, Diffusion, World Models, and More | YC Paper Club",
+      "sourceName": "YouTube/Bilibili",
+      "url": "https://www.youtube.com/watch?v=wE1ZgJdt4uM",
+      "publishedAt": "2026-12-17T12:42:42.854Z",
+      "vendors": [],
+      "technologies": [
+        "inference"
+      ],
+      "industries": [
+        "Research"
+      ],
+      "functions": [
+        "engineering"
+      ],
+      "impactScore": 70,
+      "noveltyScore": 66,
       "confidenceScore": 74,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
       "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
@@ -2388,13 +2350,13 @@
     },
     {
       "id": "a222bca7b506",
-      "rawIngestionId": "5af8d179-b0db-4266-bdde-83aeba586963",
+      "rawIngestionId": "ad61f0f7-f52f-4c69-b218-282e69d4d0cf",
       "signalType": "use_case_signal",
-      "title": "The Next Era of LLMs IS Looped Transformer",
-      "summary": "The Next Era of LLMs IS Looped Transformer",
+      "title": "The Frontier LLMs Are Starting to Loop Themselves",
+      "summary": "The Frontier LLMs Are Starting to Loop Themselves",
       "sourceName": "YouTube/Bilibili",
       "url": "https://www.youtube.com/watch?v=BZaovfFnIqk",
-      "publishedAt": "2026-12-16T16:55:39.353Z",
+      "publishedAt": "2026-12-17T12:42:43.560Z",
       "vendors": [],
       "technologies": [],
       "industries": [],
@@ -2408,13 +2370,13 @@
     },
     {
       "id": "08efdf37e36a",
-      "rawIngestionId": "157dc1ca-a0cf-43de-8c43-d0ad11749aff",
+      "rawIngestionId": "fcd78624-c69d-49de-a24d-b9c049f3d8a8",
       "signalType": "use_case_signal",
       "title": "How Reasoning LLMs Like GPT-5 Are Built?",
       "summary": "How Reasoning LLMs Like GPT-5 Are Built?",
       "sourceName": "YouTube/Bilibili",
       "url": "https://www.youtube.com/watch?v=r_pU9ZDyAO8",
-      "publishedAt": "2026-12-16T16:55:39.353Z",
+      "publishedAt": "2026-12-17T12:42:43.560Z",
       "vendors": [],
       "technologies": [
         "reasoning"
@@ -2429,21 +2391,21 @@
       "status": "draft"
     },
     {
-      "id": "d6a270ccdfd2",
-      "rawIngestionId": "a7f15600-a6d4-4dae-906c-77e9294b7c8d",
+      "id": "f88664996b44",
+      "rawIngestionId": "45c9eaf7-700e-4162-8897-56f8d0a65b04",
       "signalType": "use_case_signal",
-      "title": "Keynote: Olmo-Thinking: Training a Fully Open Reasoning Model - Nathan Lambert",
-      "summary": "Keynote: Olmo-Thinking: Training a Fully Open Reasoning Model - Nathan Lambert",
+      "title": "Understanding Reasoning LLMs (o1/o3, DeepSeek-R1, Gemini Thinking, Grok 3, Claude 3.7)",
+      "summary": "Understanding Reasoning LLMs (o1/o3, DeepSeek-R1, Gemini Thinking, Grok 3, Claude 3.7)",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=uolCS_94c4A",
-      "publishedAt": "2026-12-16T16:55:39.353Z",
+      "url": "https://www.youtube.com/watch?v=vGNxcGHsaIM",
+      "publishedAt": "2026-12-17T12:42:43.560Z",
       "vendors": [],
       "technologies": [
+        "Claude",
+        "Gemini",
         "reasoning"
       ],
-      "industries": [
-        "Research"
-      ],
+      "industries": [],
       "functions": [],
       "impactScore": 65,
       "noveltyScore": 60,
@@ -2453,21 +2415,43 @@
       "status": "draft"
     },
     {
-      "id": "617c2fb24f2f",
-      "rawIngestionId": "7d64f2f3-0a05-49cb-aebd-ff30ddf9698a",
+      "id": "24b01b4f61d2",
+      "rawIngestionId": "e1f9b6a1-aaa5-4fcc-87eb-22c61e487d54",
       "signalType": "use_case_signal",
-      "title": "The Enterprise AI Harness for the Agentic Enterprise | Dreamforce 2026",
-      "summary": "The Enterprise AI Harness for the Agentic Enterprise | Dreamforce 2026",
+      "title": "The new architecture challenging AI’s dominant idea",
+      "summary": "The new architecture challenging AI’s dominant idea",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=ACXnBZpwH0k",
-      "publishedAt": "2026-12-16T16:55:40.002Z",
+      "url": "https://www.youtube.com/watch?v=fjB6sEPC4CE",
+      "publishedAt": "2026-12-17T12:42:43.560Z",
+      "vendors": [],
+      "technologies": [],
+      "industries": [],
+      "functions": [],
+      "impactScore": 65,
+      "noveltyScore": 68,
+      "confidenceScore": 74,
+      "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
+      "implementationHint": "Implementation guidance will be enriched in the analyze stage.",
+      "status": "draft"
+    },
+    {
+      "id": "047d2eed5a07",
+      "rawIngestionId": "ab978178-1fcd-4d1d-afcf-ff7e7d97a881",
+      "signalType": "use_case_signal",
+      "title": "How to Build a Winning Enterprise AI Strategy in 2026 | Ctrl + Shifter Podcast EP05",
+      "summary": "How to Build a Winning Enterprise AI Strategy in 2026 | Ctrl + Shifter Podcast EP05",
+      "sourceName": "YouTube/Bilibili",
+      "url": "https://www.youtube.com/watch?v=01rzioo3loA",
+      "publishedAt": "2026-12-17T12:42:44.544Z",
       "vendors": [],
       "technologies": [],
       "industries": [
         "Enterprise"
       ],
-      "functions": [],
-      "impactScore": 83,
+      "functions": [
+        "strategy"
+      ],
+      "impactScore": 75,
       "noveltyScore": 60,
       "confidenceScore": 74,
       "businessImpact": "Business impact will be enriched in the analyze stage using either AI-generated or fallback analyst logic.",
@@ -2476,13 +2460,13 @@
     },
     {
       "id": "366f70b2c154",
-      "rawIngestionId": "d85c9f87-84d9-47f2-b132-78176a232b87",
+      "rawIngestionId": "b94f0480-ca58-40db-92c5-1d37d6bf0f80",
       "signalType": "use_case_signal",
       "title": "Enterprise AI as a Strategic Asset | C3 Transform 2026",
       "summary": "Enterprise AI as a Strategic Asset | C3 Transform 2026",
       "sourceName": "YouTube/Bilibili",
       "url": "https://www.youtube.com/watch?v=aSsOT_E2z1A",
-      "publishedAt": "2026-12-16T16:55:40.002Z",
+      "publishedAt": "2026-12-17T12:42:44.544Z",
       "vendors": [],
       "technologies": [],
       "industries": [
@@ -2498,13 +2482,13 @@
     },
     {
       "id": "743f7a986394",
-      "rawIngestionId": "40840c0e-68eb-4af2-a4b9-5e9647d99106",
+      "rawIngestionId": "53dc9570-1ab9-45b6-b799-b736ff0a1c94",
       "signalType": "use_case_signal",
       "title": "Creating an AI Strategy for Your Company",
       "summary": "Creating an AI Strategy for Your Company",
       "sourceName": "YouTube/Bilibili",
       "url": "https://www.youtube.com/watch?v=lAHk8YK1PjE",
-      "publishedAt": "2026-12-16T16:55:40.002Z",
+      "publishedAt": "2026-12-17T12:42:44.544Z",
       "vendors": [],
       "technologies": [],
       "industries": [],
@@ -2519,14 +2503,14 @@
       "status": "draft"
     },
     {
-      "id": "3f93ee72a97b",
-      "rawIngestionId": "23a2f1d7-75a9-4b21-b269-90cb755ff372",
+      "id": "518185013934",
+      "rawIngestionId": "3fae424c-26fa-4ca6-8350-81ce89044c58",
       "signalType": "use_case_signal",
-      "title": "Head of Analytics at Citi Explains Enterprise AI Strategy | CXOTalk 814",
-      "summary": "Head of Analytics at Citi Explains Enterprise AI Strategy | CXOTalk 814",
+      "title": "Andrew Ng: Enterprise AI Strategy (with Landing AI) - CxOTalk #365",
+      "summary": "Andrew Ng: Enterprise AI Strategy (with Landing AI) - CxOTalk #365",
       "sourceName": "YouTube/Bilibili",
-      "url": "https://www.youtube.com/watch?v=NiHwQKy3ktU",
-      "publishedAt": "2026-12-16T16:55:40.002Z",
+      "url": "https://www.youtube.com/watch?v=Y7fH2iT1m7Q",
+      "publishedAt": "2026-12-17T12:42:44.544Z",
       "vendors": [],
       "technologies": [],
       "industries": [
