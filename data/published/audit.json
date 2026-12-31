@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:55:48.261Z",
+  "generatedAt": "2026-12-31T14:10:18.485Z",
   "passed": true,
   "summary": {
     "signalCount": 98,
@@ -9,7 +9,7 @@
     "distinctSources": 10,
     "distinctThemes": 9,
     "distinctFunctions": 6,
-    "distinctIndustries": 6
+    "distinctIndustries": 7
   },
   "distributions": {
     "signalSources": [
@@ -26,6 +26,10 @@
         "count": 16
       },
       {
+        "name": "arXiv AI Research",
+        "count": 6
+      },
+      {
         "name": "OpenAI",
         "count": 6
       },
@@ -35,10 +39,6 @@
       },
       {
         "name": "Google AI",
-        "count": 6
-      },
-      {
-        "name": "arXiv AI Research",
         "count": 6
       },
       {
@@ -61,7 +61,7 @@
       },
       {
         "name": "news",
-        "count": 30
+        "count": 28
       },
       {
         "name": "use_case_signal",
@@ -73,20 +73,20 @@
       },
       {
         "name": "tool_update",
-        "count": 3
+        "count": 5
       }
     ],
     "signalFunctions": [
       {
         "name": "strategy",
-        "count": 42
+        "count": 41
       },
       {
         "name": "engineering",
-        "count": 27
+        "count": 28
       },
       {
-        "name": "customer_experience",
+        "name": "risk",
         "count": 8
       },
       {
@@ -94,7 +94,7 @@
         "count": 8
       },
       {
-        "name": "risk",
+        "name": "customer_experience",
         "count": 7
       },
       {
@@ -109,19 +109,23 @@
       },
       {
         "name": "Research",
-        "count": 28
-      },
-      {
-        "name": "Enterprise",
         "count": 27
       },
       {
+        "name": "Enterprise",
+        "count": 26
+      },
+      {
         "name": "Support",
-        "count": 11
+        "count": 12
       },
       {
         "name": "Financial Services",
         "count": 2
+      },
+      {
+        "name": "Education",
+        "count": 1
       },
       {
         "name": "Consulting",
@@ -131,19 +135,19 @@
     "signalThemes": [
       {
         "name": "Frontier Research",
-        "count": 39
+        "count": 40
       },
       {
         "name": "Model Platforms",
-        "count": 19
+        "count": 18
       },
       {
         "name": "Open-Source Stack",
-        "count": 14
+        "count": 15
       },
       {
         "name": "Customer Operations",
-        "count": 7
+        "count": 8
       },
       {
         "name": "Executive Intelligence",
@@ -155,7 +159,7 @@
       },
       {
         "name": "Workflow Orchestration",
-        "count": 5
+        "count": 3
       },
       {
         "name": "Knowledge Systems",
@@ -168,16 +172,12 @@
     ],
     "useCaseIndustries": [
       {
+        "name": "Software",
+        "count": 6
+      },
+      {
         "name": "Enterprise",
         "count": 5
-      },
-      {
-        "name": "Software",
-        "count": 5
-      },
-      {
-        "name": "SaaS",
-        "count": 3
       },
       {
         "name": "Support",
@@ -185,6 +185,10 @@
       },
       {
         "name": "Research",
+        "count": 3
+      },
+      {
+        "name": "SaaS",
         "count": 2
       },
       {
@@ -197,10 +201,6 @@
       },
       {
         "name": "Legal",
-        "count": 1
-      },
-      {
-        "name": "Financial Services",
         "count": 1
       },
       {
@@ -227,7 +227,7 @@
       },
       {
         "name": "customer_experience",
-        "count": 4
+        "count": 3
       },
       {
         "name": "engineering",
@@ -235,24 +235,24 @@
       },
       {
         "name": "product",
-        "count": 2
+        "count": 3
       }
     ],
     "predictionImpactAreas": [
-      {
-        "name": "operations",
-        "count": 5
-      },
       {
         "name": "strategy",
         "count": 5
       },
       {
-        "name": "customer_experience",
-        "count": 2
+        "name": "operations",
+        "count": 5
       },
       {
         "name": "engineering",
+        "count": 2
+      },
+      {
+        "name": "customer_experience",
         "count": 2
       },
       {
